@@ -1,0 +1,37 @@
+{
+  "model": "qwen3:1.7b",
+  "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "ollama": {
+    "version": "0.40.19"
+  },
+  "cohort": "a472333304839480bbd40e8f170428a7a22b1f6618bdd537eecb6c8e71c7124b",
+  "sources": "c4834f1bc3679cbf8a2acd757d3c648a6f1b68ee1582266d9f2a24634cb661e9",
+  "v51_cohort": "3ff8cfcbb9467158b5bfb26c40c8cd0ae735bb7eedeec1f6ea3f86bc100d3636",
+  "code": {
+    "gridveri_v6/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "gridveri_v6/campaign.py": "33f12649941612a069c86533cd605cf0409702f6b4a06af347b434f9982dbdb9",
+    "gridveri_v6/legacy/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "gridveri_v6/legacy/benchmark.py": "e215549d8f9bf6131255d2ac8d87be6134ab0d6d71de2d0d30deccdf5dbd5c2f",
+    "gridveri_v6/legacy/data.py": "b6d1b0ea7a5b257ad27c73c9d0e56bd73d7e29e84b67652e34e450e1a1e7d80a",
+    "gridveri_v6/legacy/engine.py": "b4a0d221cd7bd64a2f0895877b5e9b96fdb3b4a6471408b6b22c2d450a04697e",
+    "gridveri_v6/legacy/ollama.py": "affb7678f4fd2ff24a9992db3ce1d756145efa5a90d8da5d864425dce800ff13"
+  },
+  "methods": [
+    "keyword",
+    "v51_logistic",
+    "v51_adaptive",
+    "v6_logistic",
+    "v6_agent_only",
+    "v6_hybrid",
+    "v6_selective"
+  ],
+  "fusion_weight": 0.8,
+  "thresholds": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "calibration_min_coverage": 0.5
+}

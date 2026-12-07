@@ -1,0 +1,51 @@
+[
+  {
+    "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_b_2",
+    "path": "eia_2023.html",
+    "sha256": "7c909fa813c976fe40e0927a10c6db6c5c79b75785541009c6a2e52f79c570e8",
+    "bytes": 180258,
+    "publisher_md5": null
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/",
+    "path": "noaa_index.html",
+    "sha256": "3e4fcc82d36f624d9e6b0a73fccbaf0e1455421b8d158d3369426cc4e1f0992a",
+    "bytes": 74619,
+    "publisher_md5": null
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2023_c20261119.csv.gz",
+    "path": "StormEvents_details-ftp_v1.0_d2023_c20261119.csv.gz",
+    "sha256": "731b7c9e73900a815f0352f65c469903976f1c971614963eb5cd37196d0b47a4",
+    "bytes": 16415689,
+    "publisher_md5": null
+  },
+  {
+    "url": "https://ndownloader.figshare.com/files/44574907",
+    "path": "eaglei_outages_2023.csv",
+    "sha256": "c028f42dae8522ecfb787ad0b6461cfc809bb04856eef20cb389e486d5657f7e",
+    "bytes": 1199752423,
+    "publisher_md5": "4ef3f9290884b4151a43333d28f67369"
+  },
+  {
+    "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_b_1",
+    "path": "eia_2024.html",
+    "sha256": "7cce68314102c41ccbb84438d3161ebcb888ecc10e68c0fd0e94c4e38390b8a1",
+    "bytes": 105707,
+    "publisher_md5": null
+  },
+  {
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2024_c20261119.csv.gz",
+    "path": "StormEvents_details-ftp_v1.0_d2024_c20261119.csv.gz",
+    "sha256": "c8cd847ae2e0feaf6966b531e2d221cc0649f76393953ca3ba2d1443ff7a1cfb",
+    "bytes": 15978220,
+    "publisher_md5": null
+  },
+  {
+    "url": "https://ndownloader.figshare.com/files/53581661",
+    "path": "eaglei_outages_2024.csv",
+    "sha256": "d5d75ea4ef3943446aaf0623e9b451cb4e7796d20cc379de9cf497106ebab2e6",
+    "bytes": 1444846424,
+    "publisher_md5": "13183facf56c196c061a238303c87973"
+  }
+]

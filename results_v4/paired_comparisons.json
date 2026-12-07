@@ -1,0 +1,66 @@
+[
+  {
+    "model": "qwen3:0.6b",
+    "baseline": "fixed_llm",
+    "n": 23,
+    "delta": 0,
+    "ci95": null,
+    "blocks": 3
+  },
+  {
+    "model": "qwen3:0.6b",
+    "baseline": "static_guarded",
+    "n": 23,
+    "delta": 0,
+    "ci95": null,
+    "blocks": 3
+  },
+  {
+    "model": "qwen3:0.6b",
+    "baseline": "fixed_guarded",
+    "n": 23,
+    "delta": -0.08695652173913043,
+    "ci95": null,
+    "blocks": 3
+  },
+  {
+    "model": "qwen3:0.6b",
+    "baseline": "keyword",
+    "n": 23,
+    "delta": -0.08695652173913043,
+    "ci95": null,
+    "blocks": 3
+  },
+  {
+    "model": "qwen3:1.7b",
+    "baseline": "fixed_llm",
+    "n": 23,
+    "delta": -0.17391304347826086,
+    "ci95": null,
+    "blocks": 3
+  },
+  {
+    "model": "qwen3:1.7b",
+    "baseline": "static_guarded",
+    "n": 23,
+    "delta": 0.30434782608695654,
+    "ci95": null,
+    "blocks": 3
+  },
+  {
+    "model": "qwen3:1.7b",
+    "baseline": "fixed_guarded",
+    "n": 23,
+    "delta": -0.2608695652173913,
+    "ci95": null,
+    "blocks": 3
+  },
+  {
+    "model": "qwen3:1.7b",
+    "baseline": "keyword",
+    "n": 23,
+    "delta": -0.2608695652173913,
+    "ci95": null,
+    "blocks": 3
+  }
+]

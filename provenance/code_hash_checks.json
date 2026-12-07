@@ -1,0 +1,314 @@
+[
+  {
+    "campaign": "V102",
+    "recorded_path": "gridveri/run.py",
+    "sha256": "1d475aa59d4bf2f63666f9e5c72335eefe4eb3df5c2e2bf4d8ce2d35d604484c",
+    "repo_path": "gridveri/run.py"
+  },
+  {
+    "campaign": "V102",
+    "recorded_path": "gridveri/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repo_path": "gridveri/__init__.py"
+  },
+  {
+    "campaign": "V102",
+    "recorded_path": "gridveri/core.py",
+    "sha256": "2ad144164123f9e38544effd7013d610df766f23240963b1c3314a70ddfb5993",
+    "repo_path": "gridveri/core.py"
+  },
+  {
+    "campaign": "V102",
+    "recorded_path": "gridveri/agent.py",
+    "sha256": "f4d41cdd3046120435e9027a71221b3054454c16d92cc2a9f428045b38f8346b",
+    "repo_path": "gridveri/agent.py"
+  },
+  {
+    "campaign": "V102",
+    "recorded_path": "gridveri/data.py",
+    "sha256": "1a2af2c535a48ed8830eee7a4fabfa7b308170288b015ca8b5fb38ccf13eabee",
+    "repo_path": "gridveri/data.py"
+  },
+  {
+    "campaign": "V2",
+    "recorded_path": "gridveri_v2/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repo_path": "gridveri_v2/__init__.py"
+  },
+  {
+    "campaign": "V2",
+    "recorded_path": "gridveri_v2/cohort.py",
+    "sha256": "e1657aa951066d1d7744ca0526939e831b5d813295b1e9a234e40c5d8cf14b93",
+    "repo_path": "gridveri_v2/cohort.py"
+  },
+  {
+    "campaign": "V2",
+    "recorded_path": "gridveri_v2/engine.py",
+    "sha256": "e3d31d1baab8af2a36b2ad9547348d58d49fac7a7a36c31766886df05c2703a7",
+    "repo_path": "gridveri_v2/engine.py"
+  },
+  {
+    "campaign": "V2",
+    "recorded_path": "gridveri_v2/run.py",
+    "sha256": "d0b7049cdaa05e79c369d64f1943592745a973ec2ed1a5c62cc0177ee58bb072",
+    "repo_path": "gridveri_v2/run.py"
+  },
+  {
+    "campaign": "V2",
+    "recorded_path": "gridveri/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repo_path": "gridveri/__init__.py"
+  },
+  {
+    "campaign": "V2",
+    "recorded_path": "gridveri/agent.py",
+    "sha256": "f4d41cdd3046120435e9027a71221b3054454c16d92cc2a9f428045b38f8346b",
+    "repo_path": "gridveri/agent.py"
+  },
+  {
+    "campaign": "V2",
+    "recorded_path": "gridveri/core.py",
+    "sha256": "2ad144164123f9e38544effd7013d610df766f23240963b1c3314a70ddfb5993",
+    "repo_path": "gridveri/core.py"
+  },
+  {
+    "campaign": "V2",
+    "recorded_path": "gridveri/data.py",
+    "sha256": "1a2af2c535a48ed8830eee7a4fabfa7b308170288b015ca8b5fb38ccf13eabee",
+    "repo_path": "gridveri/data.py"
+  },
+  {
+    "campaign": "V2",
+    "recorded_path": "gridveri/run.py",
+    "sha256": "1d475aa59d4bf2f63666f9e5c72335eefe4eb3df5c2e2bf4d8ce2d35d604484c",
+    "repo_path": "gridveri/run.py"
+  },
+  {
+    "campaign": "V3",
+    "recorded_path": "gridveri_v3/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repo_path": "gridveri_v3/__init__.py"
+  },
+  {
+    "campaign": "V3",
+    "recorded_path": "gridveri_v3/engine.py",
+    "sha256": "81f1e3c6f73254166b614dfea33e5d6940377b8d6571aea1447eb654649be390",
+    "repo_path": "gridveri_v3/engine.py"
+  },
+  {
+    "campaign": "V3",
+    "recorded_path": "gridveri_v3/run.py",
+    "sha256": "d47bd60f6e46a49253fa14e7c5aa6264c5abc11dcccf7384bca9bdc5f6fe44fb",
+    "repo_path": "gridveri_v3/run.py"
+  },
+  {
+    "campaign": "V3",
+    "recorded_path": "gridveri_v2/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repo_path": "gridveri_v2/__init__.py"
+  },
+  {
+    "campaign": "V3",
+    "recorded_path": "gridveri_v2/cohort.py",
+    "sha256": "e1657aa951066d1d7744ca0526939e831b5d813295b1e9a234e40c5d8cf14b93",
+    "repo_path": "gridveri_v2/cohort.py"
+  },
+  {
+    "campaign": "V3",
+    "recorded_path": "gridveri_v2/engine.py",
+    "sha256": "e3d31d1baab8af2a36b2ad9547348d58d49fac7a7a36c31766886df05c2703a7",
+    "repo_path": "gridveri_v2/engine.py"
+  },
+  {
+    "campaign": "V3",
+    "recorded_path": "gridveri_v2/run.py",
+    "sha256": "d0b7049cdaa05e79c369d64f1943592745a973ec2ed1a5c62cc0177ee58bb072",
+    "repo_path": "gridveri_v2/run.py"
+  },
+  {
+    "campaign": "V3",
+    "recorded_path": "gridveri/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repo_path": "gridveri/__init__.py"
+  },
+  {
+    "campaign": "V3",
+    "recorded_path": "gridveri/agent.py",
+    "sha256": "f4d41cdd3046120435e9027a71221b3054454c16d92cc2a9f428045b38f8346b",
+    "repo_path": "gridveri/agent.py"
+  },
+  {
+    "campaign": "V3",
+    "recorded_path": "gridveri/core.py",
+    "sha256": "2ad144164123f9e38544effd7013d610df766f23240963b1c3314a70ddfb5993",
+    "repo_path": "gridveri/core.py"
+  },
+  {
+    "campaign": "V3",
+    "recorded_path": "gridveri/data.py",
+    "sha256": "1a2af2c535a48ed8830eee7a4fabfa7b308170288b015ca8b5fb38ccf13eabee",
+    "repo_path": "gridveri/data.py"
+  },
+  {
+    "campaign": "V3",
+    "recorded_path": "gridveri/run.py",
+    "sha256": "1d475aa59d4bf2f63666f9e5c72335eefe4eb3df5c2e2bf4d8ce2d35d604484c",
+    "repo_path": "gridveri/run.py"
+  },
+  {
+    "campaign": "V4",
+    "recorded_path": "gridveri_v4/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repo_path": "gridveri_v4/__init__.py"
+  },
+  {
+    "campaign": "V4",
+    "recorded_path": "gridveri_v4/data.py",
+    "sha256": "b6d1b0ea7a5b257ad27c73c9d0e56bd73d7e29e84b67652e34e450e1a1e7d80a",
+    "repo_path": "gridveri_v4/data.py"
+  },
+  {
+    "campaign": "V4",
+    "recorded_path": "gridveri_v4/engine.py",
+    "sha256": "3c68433316533fec0f5a42866f3490147eca96a63ba6e22bd21bae0d85608f99",
+    "repo_path": "gridveri_v4/engine.py"
+  },
+  {
+    "campaign": "V4",
+    "recorded_path": "gridveri_v4/run.py",
+    "sha256": "8d493084955a93aa1cebe8b87190d578c19018f2ee05028b71bf59c784cfd915",
+    "repo_path": "gridveri_v4/run.py"
+  },
+  {
+    "campaign": "V5",
+    "recorded_path": "gridveri_v5/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repo_path": "gridveri_v5/__init__.py"
+  },
+  {
+    "campaign": "V5",
+    "recorded_path": "gridveri_v5/benchmark.py",
+    "sha256": "e215549d8f9bf6131255d2ac8d87be6134ab0d6d71de2d0d30deccdf5dbd5c2f",
+    "repo_path": "gridveri_v5/benchmark.py"
+  },
+  {
+    "campaign": "V5",
+    "recorded_path": "gridveri_v5/data.py",
+    "sha256": "b6d1b0ea7a5b257ad27c73c9d0e56bd73d7e29e84b67652e34e450e1a1e7d80a",
+    "repo_path": "gridveri_v5/data.py"
+  },
+  {
+    "campaign": "V5",
+    "recorded_path": "gridveri_v5/engine.py",
+    "sha256": "c211d9070160d288b27b44089ca4e328856844f8c35e52aea3106ec871d7ce01",
+    "repo_path": "gridveri_v5/engine.py"
+  },
+  {
+    "campaign": "V5",
+    "recorded_path": "gridveri_v5/ollama.py",
+    "sha256": "6602ce775ee59d1f9e24430093c66749c142875601fbfd9c3c27ea204c53af11",
+    "repo_path": "gridveri_v5/ollama.py"
+  },
+  {
+    "campaign": "V5",
+    "recorded_path": "gridveri_v5/run.py",
+    "sha256": "896dc79a4c18c49fe5b4a331c904b843bce8c24ba2afc12d463303d4cee564d7",
+    "repo_path": "gridveri_v5/run.py"
+  },
+  {
+    "campaign": "V51",
+    "recorded_path": "gridveri_v51/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repo_path": "gridveri_v51/__init__.py"
+  },
+  {
+    "campaign": "V51",
+    "recorded_path": "gridveri_v51/benchmark.py",
+    "sha256": "e215549d8f9bf6131255d2ac8d87be6134ab0d6d71de2d0d30deccdf5dbd5c2f",
+    "repo_path": "gridveri_v51/benchmark.py"
+  },
+  {
+    "campaign": "V51",
+    "recorded_path": "gridveri_v51/data.py",
+    "sha256": "b6d1b0ea7a5b257ad27c73c9d0e56bd73d7e29e84b67652e34e450e1a1e7d80a",
+    "repo_path": "gridveri_v51/data.py"
+  },
+  {
+    "campaign": "V51",
+    "recorded_path": "gridveri_v51/engine.py",
+    "sha256": "b4a0d221cd7bd64a2f0895877b5e9b96fdb3b4a6471408b6b22c2d450a04697e",
+    "repo_path": "gridveri_v51/engine.py"
+  },
+  {
+    "campaign": "V51",
+    "recorded_path": "gridveri_v51/ollama.py",
+    "sha256": "affb7678f4fd2ff24a9992db3ce1d756145efa5a90d8da5d864425dce800ff13",
+    "repo_path": "gridveri_v51/ollama.py"
+  },
+  {
+    "campaign": "V51",
+    "recorded_path": "gridveri_v51/recovery.py",
+    "sha256": "b13232715c38eee61782e5abd62e3f3ef5ad9431ba323e4b2c2cd6e921f06d5a",
+    "repo_path": "gridveri_v51/recovery.py"
+  },
+  {
+    "campaign": "V51",
+    "recorded_path": "gridveri_v51/run.py",
+    "sha256": "0589b6feed08e4b5f0d216c9b98cc8664c6e1467d18dd28d4d1a1569dfc98fb2",
+    "repo_path": "gridveri_v51/run.py"
+  },
+  {
+    "campaign": "V6",
+    "recorded_path": "gridveri_v6/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repo_path": "gridveri_v6/__init__.py"
+  },
+  {
+    "campaign": "V6",
+    "recorded_path": "gridveri_v6/campaign.py",
+    "sha256": "33f12649941612a069c86533cd605cf0409702f6b4a06af347b434f9982dbdb9",
+    "repo_path": "gridveri_v6/campaign.py"
+  },
+  {
+    "campaign": "V6",
+    "recorded_path": "gridveri_v6/legacy/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repo_path": "gridveri_v6/legacy/__init__.py"
+  },
+  {
+    "campaign": "V6",
+    "recorded_path": "gridveri_v6/legacy/benchmark.py",
+    "sha256": "e215549d8f9bf6131255d2ac8d87be6134ab0d6d71de2d0d30deccdf5dbd5c2f",
+    "repo_path": "gridveri_v6/legacy/benchmark.py"
+  },
+  {
+    "campaign": "V6",
+    "recorded_path": "gridveri_v6/legacy/data.py",
+    "sha256": "b6d1b0ea7a5b257ad27c73c9d0e56bd73d7e29e84b67652e34e450e1a1e7d80a",
+    "repo_path": "gridveri_v6/legacy/data.py"
+  },
+  {
+    "campaign": "V6",
+    "recorded_path": "gridveri_v6/legacy/engine.py",
+    "sha256": "b4a0d221cd7bd64a2f0895877b5e9b96fdb3b4a6471408b6b22c2d450a04697e",
+    "repo_path": "gridveri_v6/legacy/engine.py"
+  },
+  {
+    "campaign": "V6",
+    "recorded_path": "gridveri_v6/legacy/ollama.py",
+    "sha256": "affb7678f4fd2ff24a9992db3ce1d756145efa5a90d8da5d864425dce800ff13",
+    "repo_path": "gridveri_v6/legacy/ollama.py"
+  },
+  {
+    "campaign": "V7",
+    "recorded_path": "gridveri_v7/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repo_path": "gridveri_v7/__init__.py"
+  },
+  {
+    "campaign": "V7",
+    "recorded_path": "gridveri_v7/campaign.py",
+    "sha256": "e711b34cca735ca72a9bb1f7a9e79f2fbe1a35928b1611c2e576fdea50f48b94",
+    "repo_path": "gridveri_v7/campaign.py"
+  }
+]

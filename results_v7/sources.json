@@ -1,0 +1,2634 @@
+{
+  "prior_sources": [
+    {
+      "url": "https://zenodo.org/records/15507759/files/2019_Annual_Summary.xls?download=1",
+      "path": "2019_Annual_Summary.xls",
+      "sha256": "a034140e8148881f9a0138991dd2c66e50e9a65880cf84c3aba64417329ff6e9",
+      "bytes": 96256,
+      "publisher_md5": "d014b7fdd6bf52826e452f2c01030565"
+    },
+    {
+      "url": "https://zenodo.org/records/15507759/files/2020_Annual_Summary.xls?download=1",
+      "path": "2020_Annual_Summary.xls",
+      "sha256": "2f4464f93c59f3f76e2e1acdfdbe877f87784ea56d60cce2ac06a53a9bed7e8e",
+      "bytes": 119808,
+      "publisher_md5": "2ca92867c9ceea52a226e67e92f24499"
+    },
+    {
+      "url": "https://zenodo.org/records/15507759/files/2021_Annual_Summary.xls?download=1",
+      "path": "2021_Annual_Summary.xls",
+      "sha256": "ee75786c27ef65c0619288be38a320bc90863020896700e63f9699ac23e5051e",
+      "bytes": 133632,
+      "publisher_md5": "7b71b7589cbde96831c8e6f1cb636023"
+    },
+    {
+      "url": "https://zenodo.org/records/15507759/files/2022_Annual_Summary.xls?download=1",
+      "path": "2022_Annual_Summary.xls",
+      "sha256": "894539989df4443e005b007e27b0930fed71f257a70c3895b547dff794e60bd8",
+      "bytes": 134144,
+      "publisher_md5": "f45b6a782cb2167c6672651d6143ad9b"
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2019_c20261119.csv.gz",
+      "path": "StormEvents_details-ftp_v1.0_d2019_c20261119.csv.gz",
+      "sha256": "35ae6ee519ff19e057ada1f55e42e3e86a7faaeebee3e48390c82a36f639f939",
+      "bytes": 14633413,
+      "publisher_md5": null
+    },
+    {
+      "url": "https://ndownloader.figshare.com/files/42547885",
+      "path": "eaglei_outages_2019.csv",
+      "sha256": "4cc277a138b326bd0e1f203558539a9422b40dacdf439e3d5b58ee71d7462d27",
+      "bytes": 1102778792,
+      "publisher_md5": "0ff77af0106486eb7bdc6c5051bd916a"
+    },
+    {
+      "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2019_Jan_Jun.csv",
+      "path": "EIA930_BALANCE_2019_Jan_Jun.csv",
+      "sha256": "02548d6bc49f3cffba1e66eb83a42e1d40194b1301f0f872baf2945e615af1b0",
+      "bytes": 43369791,
+      "publisher_md5": null
+    },
+    {
+      "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2019_Jul_Dec.csv",
+      "path": "EIA930_BALANCE_2019_Jul_Dec.csv",
+      "sha256": "5ec5c85be997c6c56bdcf42be3443a4bb6eb0851d704065c11c02eac0d3c48d1",
+      "bytes": 44134576,
+      "publisher_md5": null
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2020_c20261119.csv.gz",
+      "path": "StormEvents_details-ftp_v1.0_d2020_c20261119.csv.gz",
+      "sha256": "7f154656d057a24e37fb4d67d1825b5ba6357387fa0b8057e0cc9e2335647738",
+      "bytes": 13501900,
+      "publisher_md5": null
+    },
+    {
+      "url": "https://ndownloader.figshare.com/files/42547894",
+      "path": "eaglei_outages_2020.csv",
+      "sha256": "2a20b62e5245b1b9d4fcedc1bdbaf691bb1e17f75094975c8c6cb854f52e721a",
+      "bytes": 1170699724,
+      "publisher_md5": "3b1e76e7ff0445da2b9a2fe4819c0e88"
+    },
+    {
+      "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2020_Jan_Jun.csv",
+      "path": "EIA930_BALANCE_2020_Jan_Jun.csv",
+      "sha256": "fff83ed20365e69933bdd6ebde06afaa8083930c613363c438844b0fd52034cf",
+      "bytes": 42970027,
+      "publisher_md5": null
+    },
+    {
+      "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2020_Jul_Dec.csv",
+      "path": "EIA930_BALANCE_2020_Jul_Dec.csv",
+      "sha256": "47788a718c26eae5a2453e3471c2b9e7d1a11062a0de70e2dca803163de5a754",
+      "bytes": 43635740,
+      "publisher_md5": null
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2021_c20261119.csv.gz",
+      "path": "StormEvents_details-ftp_v1.0_d2021_c20261119.csv.gz",
+      "sha256": "152e89ea4fae613ebe7a572451fc147da4f996d4956118f6d5b9f5044d6b06c8",
+      "bytes": 13590067,
+      "publisher_md5": null
+    },
+    {
+      "url": "https://ndownloader.figshare.com/files/42547891",
+      "path": "eaglei_outages_2021.csv",
+      "sha256": "e3e7ac40a40d92d92488501881ab381b8931833e486941424ac55ea20ffde319",
+      "bytes": 1141058232,
+      "publisher_md5": "b5a5912be793ca22dddcc73ca2c3379d"
+    },
+    {
+      "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2021_Jan_Jun.csv",
+      "path": "EIA930_BALANCE_2021_Jan_Jun.csv",
+      "sha256": "40b183f333e0f3edc1b9a2ed48b792eff00fd477915dae79ce5784e862380f7f",
+      "bytes": 43073764,
+      "publisher_md5": null
+    },
+    {
+      "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2021_Jul_Dec.csv",
+      "path": "EIA930_BALANCE_2021_Jul_Dec.csv",
+      "sha256": "66afadcab6865f74cebd6db82e363a66976846241c040cba66baf240afcd669b",
+      "bytes": 43438192,
+      "publisher_md5": null
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2022_c20261119.csv.gz",
+      "path": "StormEvents_details-ftp_v1.0_d2022_c20261119.csv.gz",
+      "sha256": "9dc456141499b46593c2598c05cf95bf4d4c19d24066368aacff61005bb2bdd1",
+      "bytes": 15228337,
+      "publisher_md5": null
+    },
+    {
+      "url": "https://ndownloader.figshare.com/files/42547897",
+      "path": "eaglei_outages_2022.csv",
+      "sha256": "ff8b58ae30fcbaf290f820bcd4f1420e536994bc9f0a87bb80991130478461b0",
+      "bytes": 1187596176,
+      "publisher_md5": "0cd04f23ac90ec4ec20ce3a63dcfa25a"
+    },
+    {
+      "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2022_Jan_Jun.csv",
+      "path": "EIA930_BALANCE_2022_Jan_Jun.csv",
+      "sha256": "d3d315a0c29d9527a1c64cf6ddcdcc5c0b7281fddd99199bd70f06d242e503d5",
+      "bytes": 42567904,
+      "publisher_md5": null
+    },
+    {
+      "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2022_Jul_Dec.csv",
+      "path": "EIA930_BALANCE_2022_Jul_Dec.csv",
+      "sha256": "267575c29ef40f386bcf3bc3993013b9ce13a3a154b89b702559a75dd742976d",
+      "bytes": 42909865,
+      "publisher_md5": null
+    }
+  ],
+  "nrc": [
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/index",
+      "path": "nrc/index_2019_0.html",
+      "sha256": "b185f71758dacf1830b51e48f6230a380142c485af2582063c6b25cdae791a13",
+      "kind": "NRC index"
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190107en",
+      "path": "nrc/2019-01-07.html",
+      "sha256": "adbe2a20fad9023766e41f1b83be8fb8d57a4fc46c35d8b89780d651b115e728",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190108en",
+      "path": "nrc/2019-01-08.html",
+      "sha256": "035498ec4c3e1ac112c64d7e4685dafab40988e86fd80457ced9c89a01158bc4",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190109en",
+      "path": "nrc/2019-01-09.html",
+      "sha256": "f3c9ef806fb355350645a552ccceed0fde64cc6b733ea4362bf9ea2d2e3235f3",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190110en",
+      "path": "nrc/2019-01-10.html",
+      "sha256": "fc0cc9c2b648b8517ed3e7701048b9e85dcf302f1b16648c3fcb016e145bbfc9",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190116en",
+      "path": "nrc/2019-01-16.html",
+      "sha256": "7ec283edd2e372201e083592d120c88f3e7056842b8e8f74192825d1d32743c1",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 3
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190117en",
+      "path": "nrc/2019-01-17.html",
+      "sha256": "8a33813fb5c7755fd0451319850035488909e8104ce45c730b6aae938873b6ac",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190118en",
+      "path": "nrc/2019-01-18.html",
+      "sha256": "f083d37837b815b59ac167b416f4378ce9d1bbc265284c81fd66c045234d9780",
+      "kind": "NRC report",
+      "event_headers": 5,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190129en",
+      "path": "nrc/2019-01-29.html",
+      "sha256": "04c0d3fd01e73ad986328b3fc1ad16f657b60a3969efc6ebe5c8fec87533d395",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190130en",
+      "path": "nrc/2019-01-30.html",
+      "sha256": "0fef396210fbd4053c59e8fcc46537b4c2f7e7752da115021eb2b4e60982ed2b",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190131en",
+      "path": "nrc/2019-01-31.html",
+      "sha256": "6bfe5f3e3dc2c149229634474e4a325455b6baa4c0b7071b84404e25f251c083",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190201en",
+      "path": "nrc/2019-02-01.html",
+      "sha256": "611b235498bf2b83e768a0dec67ecf82271b67341d24724fa21eb62791163c22",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190205en",
+      "path": "nrc/2019-02-05.html",
+      "sha256": "5a5b59e5afa2fb80324183ba5e8262faa057910ed00b7db904395fe4875fdedf",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190207en",
+      "path": "nrc/2019-02-07.html",
+      "sha256": "0295027f2ffca2c7893e22a507b910964312a58095211aeb41dcb8b4ba2574d8",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190208en",
+      "path": "nrc/2019-02-08.html",
+      "sha256": "eab5c88bb0d40599d003f3dd1abee2b8c02188b0092ea7136205c5386bb9438a",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190210en",
+      "path": "nrc/2019-02-10.html",
+      "sha256": "d6f7b6f6c5cc5491252c2f91a3b8502b6e19fc7eb7e432d71a14aaf74ac9cc71",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190214en",
+      "path": "nrc/2019-02-14.html",
+      "sha256": "89c5ffd8fde60aa6dc172f700917d1e1075c798f85c0130be6f761258f9edbd4",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190215en",
+      "path": "nrc/2019-02-15.html",
+      "sha256": "e7fd51586fa918c411e72f1e9e365a40cd31d83b20e8e02bd20c64c2b1575208",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190216en",
+      "path": "nrc/2019-02-16.html",
+      "sha256": "c95e3ef34987e04e49ce0289852d44d22240cf2929f01bfa49b3f8a1d543640f",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190219en",
+      "path": "nrc/2019-02-19.html",
+      "sha256": "71693f1487e3035dba0131305398d55de17645e3eec73e82a9878117b4e3b4d1",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190220en",
+      "path": "nrc/2019-02-20.html",
+      "sha256": "b13a2c24c15d1464e12f50080ac92e84ec404c9bea8a60e5c61ec6325329a171",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190221en",
+      "path": "nrc/2019-02-21.html",
+      "sha256": "a70737cd66268ba3fa1452a359e39f52960e0491ec5f8fb735fb87a78e5a5467",
+      "kind": "NRC report",
+      "event_headers": 5,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190222en",
+      "path": "nrc/2019-02-22.html",
+      "sha256": "78d40cb883addd72ecb15ce5065f05a310e11e296196ac4b4038edd3e3ed0c37",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190224en",
+      "path": "nrc/2019-02-24.html",
+      "sha256": "d318dfc8fe8814288f5489cdde32fe31bd5d353134656fcc5b6450b7c54da758",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190225en",
+      "path": "nrc/2019-02-25.html",
+      "sha256": "17efa72dcfd7692533983b9d9de5f6f82122a9fad1612c6fbbabc5c9298e3319",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190226en",
+      "path": "nrc/2019-02-26.html",
+      "sha256": "4dd343c56935fc76773f9a3ee21766192d47cafd9660187b89e160949636bc3e",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190227en",
+      "path": "nrc/2019-02-27.html",
+      "sha256": "d66d987c311d5be8137d2d90c537a1350b08ef98a043c6f15e29af5f8898356a",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190305en",
+      "path": "nrc/2019-03-05.html",
+      "sha256": "092ea5fc0bd0f8204d5edf85472bfc9959224864ee0be1d735751f5455cb6bf2",
+      "kind": "NRC report",
+      "event_headers": 5,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190306en",
+      "path": "nrc/2019-03-06.html",
+      "sha256": "027cc7ac31545af35833bb0dc66eb7bbc2d38be5a504d900d3556a4a02778993",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190307en",
+      "path": "nrc/2019-03-07.html",
+      "sha256": "e6e3fb169fe41bc139eeb16b560342d17b7788d79bad5f06c199bbec0b9792cd",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190308en",
+      "path": "nrc/2019-03-08.html",
+      "sha256": "aa2b27497c335983d2c62f44444202518836e8503083c962e7b23ed7d36cf68c",
+      "kind": "NRC report",
+      "event_headers": 5,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190313en",
+      "path": "nrc/2019-03-13.html",
+      "sha256": "312e65ce108f6f5a415537fba6c61084c4f8bd129841c4f3c7d0c198e4bb1c91",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190314en",
+      "path": "nrc/2019-03-14.html",
+      "sha256": "d310eb2b884b238f37087ba8ce388e8b069413fb93f7ed4e0af722414f5d02b5",
+      "kind": "NRC report",
+      "event_headers": 5,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190315en",
+      "path": "nrc/2019-03-15.html",
+      "sha256": "fc17dd2ecae04c7bfa6bc38158e49405b72f6ba1be9e3cece55acc6f495c4f37",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190316en",
+      "path": "nrc/2019-03-16.html",
+      "sha256": "b8b85cd022dc645f0117def5334e498b8abe4d4e2b6264236147985a4937afe0",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190403en",
+      "path": "nrc/2019-04-03.html",
+      "sha256": "466857011b51404c38bdc5fa32698a9bdbdf524418b0d6f718313ea03fc123d8",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190404en",
+      "path": "nrc/2019-04-04.html",
+      "sha256": "8a5ef61c449296eb4ec7c64136445fe98e21fc50f6020c63f3b323026d243161",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190405en",
+      "path": "nrc/2019-04-05.html",
+      "sha256": "5f153f2473b6395b9977955eb8a4d80434dbfc0a449b811cde7077eab49b0b84",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190406en",
+      "path": "nrc/2019-04-06.html",
+      "sha256": "a37ffacd267809338c74f373ac6c48e76fda82552006d3113eef9edec14c9204",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190415en",
+      "path": "nrc/2019-04-15.html",
+      "sha256": "9878a0f504b34574a522c375dfff4cd02b32d183a9639afd62f0ac099bb52bf8",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190416en",
+      "path": "nrc/2019-04-16.html",
+      "sha256": "90936acd81f52139d0dfa33e6a1a011c308a079ab1a47ae2d12f0a308fb6c7d8",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190417en",
+      "path": "nrc/2019-04-17.html",
+      "sha256": "369b7fd0a8e5f2c9468a3b69e3f6dd810522a1879acf1988c597cc2e45cc2c5d",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190418en",
+      "path": "nrc/2019-04-18.html",
+      "sha256": "d2b19d3b24a0c1c1000f6186141dd131295fb6a3c6d56d6f69e2016f9b16a44a",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190419en",
+      "path": "nrc/2019-04-19.html",
+      "sha256": "9dd453fadd14d31e2682604b9617472726762b872c70db6b854f3faa00ac5f4e",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190420en",
+      "path": "nrc/2019-04-20.html",
+      "sha256": "b8dacb7137314220682b0aadc67313d6d89702b17f8a2e45cdb51f016cf21471",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190421en",
+      "path": "nrc/2019-04-21.html",
+      "sha256": "408a4f659cd0ddda2f3f127419afb5e79ec39a4851a545e31ee90666d28a88d7",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190515en",
+      "path": "nrc/2019-05-15.html",
+      "sha256": "43c678fb73a1dad859c59f441d35af505d44f2ca4b9f8fc5e0186f4423c86dd4",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190516en",
+      "path": "nrc/2019-05-16.html",
+      "sha256": "927ce9975e92f3c51391898260c707cd07c3af42b8f4a14d4b0138766c60cf1e",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190517en",
+      "path": "nrc/2019-05-17.html",
+      "sha256": "0ced341920f9b78beb61d5e14f51fe9ff46f784a5173c944fd385f63c4e71421",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190518en",
+      "path": "nrc/2019-05-18.html",
+      "sha256": "5f773e6c963ba0857ebb29a7c53332d97d138bee26c8f6a00078b6186c4ca18c",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190524en",
+      "path": "nrc/2019-05-24.html",
+      "sha256": "d062152f6f92c9e6a8ba52deef0f545fbd775e7c15e77de1f032ffa5ec2893e9",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 3
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190525en",
+      "path": "nrc/2019-05-25.html",
+      "sha256": "187d27f5ba8a8a48513ba4536cd8d64a713f91d4d57495f7b7c6e260f3c9ab91",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190526en",
+      "path": "nrc/2019-05-26.html",
+      "sha256": "27fbcfb8752089c3b8002f3e8c7ae95333379190cce79d245707b82aaf863d48",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190527en",
+      "path": "nrc/2019-05-27.html",
+      "sha256": "72c9247fa8d55e38909064b0b06f1eb72e251a91482f6c4f01029ae6a522602e",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190611en",
+      "path": "nrc/2019-06-11.html",
+      "sha256": "0b339b7cc2e2160a139e35d86598f4375c3092fd580b1201eed0f756de953471",
+      "kind": "NRC report",
+      "event_headers": 6,
+      "parsed_power_reactor_events": 4
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190612en",
+      "path": "nrc/2019-06-12.html",
+      "sha256": "7b96c43be7be713079d9bc43c396b7a98eec43169078207e136a7c2006fa62e7",
+      "kind": "NRC report",
+      "event_headers": 5,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190613en",
+      "path": "nrc/2019-06-13.html",
+      "sha256": "76e5ebb1ef824dd619b21bf85d3a8438dd4420661d4d58c9076146ec5b6e591c",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190614en",
+      "path": "nrc/2019-06-14.html",
+      "sha256": "4459e61c1dd37688431f84aabbd1b3f2d947e93614b3e56dcda06ca460ca0314",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190617en",
+      "path": "nrc/2019-06-17.html",
+      "sha256": "01a77d7965ef1b96db7dffe8465e4dba001cb27a85a86180eed56da697e59b24",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190618en",
+      "path": "nrc/2019-06-18.html",
+      "sha256": "97f29ac349513ad3bf6f3c1af4d4f0b4c2565a9c1170b12c27a7d8601afebe78",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190619en",
+      "path": "nrc/2019-06-19.html",
+      "sha256": "5a1bc40dcbab90d2d879582fb47ecc046fee4b38c08715e4fa6fa43009b76fa2",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190620en",
+      "path": "nrc/2019-06-20.html",
+      "sha256": "8a2cfe6f22c1e4d409acb93692a04b8cc791bbf42e5c3a9f984b1aa48de912c1",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190621en",
+      "path": "nrc/2019-06-21.html",
+      "sha256": "1fa0cc32a0f3472f07e9cd51256adea095419f9f484c9a1510645eae4d6761bb",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190622en",
+      "path": "nrc/2019-06-22.html",
+      "sha256": "ff5b811f956ac7f0aee54328a281017af51ca1a37517ae2ea245c05805e15fd6",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190624en",
+      "path": "nrc/2019-06-24.html",
+      "sha256": "509b642e6b7dbc6a2e5612690cf5ff0fcf7316e4254237b3b238f16d1938cd4f",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190625en",
+      "path": "nrc/2019-06-25.html",
+      "sha256": "242b890a92d945ec8ccde86a0fd26acba04c81842561ad18ff7e5666f0c76f33",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190626en",
+      "path": "nrc/2019-06-26.html",
+      "sha256": "9115e109c0897fe5359418d06597c1ea099584d9b052e52797ecacdc086b0928",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190627en",
+      "path": "nrc/2019-06-27.html",
+      "sha256": "034e9a40a79f4cd936740ab01afa1a50829cb2e9fca9d4dd1dd0103c6f4333bb",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190711en",
+      "path": "nrc/2019-07-11.html",
+      "sha256": "0899d127f56d902badc53ff74970706bf5017ecdbfd8cca93ddd2b37e6a325be",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190712en",
+      "path": "nrc/2019-07-12.html",
+      "sha256": "1cf224e86a49e580d96188549ef9728e74550b025509ea8c346dd864b8486a14",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190713en",
+      "path": "nrc/2019-07-13.html",
+      "sha256": "10961fc3e457bd937e2bb253d1a235a5b9afae625ad8d499b32ef79a8f2f7b76",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190722en",
+      "path": "nrc/2019-07-22.html",
+      "sha256": "97702d301cb791842c387302551f39be6d589e583446b0383fab7f7d2693a4c9",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190723en",
+      "path": "nrc/2019-07-23.html",
+      "sha256": "772d59228421891b704f11ae63f5b142989edd3963926c8ac9cddd6ee7911f53",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190725en",
+      "path": "nrc/2019-07-25.html",
+      "sha256": "ad049b2fc95fd03e763da326b9b7c1ee73de4b50b5298b512263ad4713c8a158",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190726en",
+      "path": "nrc/2019-07-26.html",
+      "sha256": "66862977e26c670b04b7027607288b4f4f2ad7e4a132aa0cb3154fb7d2262a5f",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190811en",
+      "path": "nrc/2019-08-11.html",
+      "sha256": "c6767099c2ecece86869481356dee78dc0a98b3dc6320220efe1ccf92b37de1f",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190812en",
+      "path": "nrc/2019-08-12.html",
+      "sha256": "0cb24f6f561662401ee3c69ec9bedfcd07f8900be6961ffb1bacfb85b3b5cab3",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190813en",
+      "path": "nrc/2019-08-13.html",
+      "sha256": "cc96e0c2b073fb99c1131df345e1f7a7c7593b1a259431a798f335df1502ec25",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190814en",
+      "path": "nrc/2019-08-14.html",
+      "sha256": "b29f2d4f804478e48b617a608bea7cc38801203aaefae10cb76bbea380908f7b",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190815en",
+      "path": "nrc/2019-08-15.html",
+      "sha256": "e1debe31b3c5a1eaab5345c7e5076bdc3e92dc77de3c2cddc0984b922463bb96",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190816en",
+      "path": "nrc/2019-08-16.html",
+      "sha256": "08c83d8e6ffc89fa73472279182469c90bddf35845392548f09117b74c242235",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190826en",
+      "path": "nrc/2019-08-26.html",
+      "sha256": "8556b4bfa4b5a6e1a3c77033b417ae9359e5e920f6fc3c149ac52aec04fdeb68",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190827en",
+      "path": "nrc/2019-08-27.html",
+      "sha256": "a9ddb487a57af16ac0e0882ca7c619b7120c4f6620b5a9457f01678d5526423f",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190828en",
+      "path": "nrc/2019-08-28.html",
+      "sha256": "796aa70ee6a8fee94617b903ff6ed65ddb87bb1ab413fc93ec5931a53eb8120a",
+      "kind": "NRC report",
+      "event_headers": 5,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190829en",
+      "path": "nrc/2019-08-29.html",
+      "sha256": "a6ce9d445332cce2c80f238e1e8bc03e809daf1ecaba7410ca246cc4119aeebd",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190831en",
+      "path": "nrc/2019-08-31.html",
+      "sha256": "c93dc3f07694b7342c15f6ea0362874b4d4d5b4ff998b770b49148e35ca56758",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190901en",
+      "path": "nrc/2019-09-01.html",
+      "sha256": "df0a78aec87f60efa2c24fa219196719062d8896a687a36049d040e0db1f33ac",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190905en",
+      "path": "nrc/2019-09-05.html",
+      "sha256": "3b28fc77f5c568f594369c0760bd8f1b05613dcefe7304f373c6159cd6393af0",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190906en",
+      "path": "nrc/2019-09-06.html",
+      "sha256": "d54339536838eb472473b78233d0f2890deeabf6eb691d84af9c4b533c4b285b",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190907en",
+      "path": "nrc/2019-09-07.html",
+      "sha256": "a21215f1965ce63c3570e1b9e5c3c3b60be4454f2944d224abf5da3df26abb60",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190911en",
+      "path": "nrc/2019-09-11.html",
+      "sha256": "6965ef44988dc1cee312091516c015c683a4a59fd6f57737e185d88b0987d5c8",
+      "kind": "NRC report",
+      "event_headers": 7,
+      "parsed_power_reactor_events": 3
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190912en",
+      "path": "nrc/2019-09-12.html",
+      "sha256": "a2fdb2a398a7f2c3870c725b4732f147fca0ad7133b8737d1510f80091c8a241",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190913en",
+      "path": "nrc/2019-09-13.html",
+      "sha256": "2c85139ab3050c053542ba2d909d8cffa7c6d0d794a0a4f413befc21f78f4765",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 3
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190930en",
+      "path": "nrc/2019-09-30.html",
+      "sha256": "62f09c696a5ebd060362ffb364b09563c5bcdae25ce5c2ab5952c5ead630513f",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191001en",
+      "path": "nrc/2019-10-01.html",
+      "sha256": "0b4ac7fe96f87ac7e6c5da010774984823fc143606ced761735241f7cc745007",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191002en",
+      "path": "nrc/2019-10-02.html",
+      "sha256": "2e2160cb0223557e663f923fd9f69bc0d22dce73f09130f09ace1942455224a8",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191003en",
+      "path": "nrc/2019-10-03.html",
+      "sha256": "2d7e1de93999349c5c6a53452151b5b31372311ea08a324b3b8435bf66633688",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191016en",
+      "path": "nrc/2019-10-16.html",
+      "sha256": "90633b31681feb2ecc0584089d4c5f7c432963fbc08d7099228cdc840c050eb6",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191017en",
+      "path": "nrc/2019-10-17.html",
+      "sha256": "33cd9e2bdacd4d344fcc8e083921b08c40ff14e80f32c5adf0b59c58951e19f2",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191018en",
+      "path": "nrc/2019-10-18.html",
+      "sha256": "9fa36fa14797e435ff69dd125d6b8a0bdb3d397b5f7a0e360d64eb5956336ac5",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191020en",
+      "path": "nrc/2019-10-20.html",
+      "sha256": "17a23f11133f820b18d6347427ada38c3d33acf1097493d8c002b364ac57a3bf",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191021en",
+      "path": "nrc/2019-10-21.html",
+      "sha256": "f36cc29bddc6eecb774317fcff185a7d0715e9bf046283981641e05604693bd8",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191022en",
+      "path": "nrc/2019-10-22.html",
+      "sha256": "e2953e538f60f789b99a6a1bbf970acce1482b8f08b45566a0f5611160bce10e",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191023en",
+      "path": "nrc/2019-10-23.html",
+      "sha256": "7ef7943fefa128c07934a38dec6721e4e26e38c48b5c82403487d280801907ca",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191026en",
+      "path": "nrc/2019-10-26.html",
+      "sha256": "084a07062f627bc0f993e0ee5d3d586ad474642c37c079c9e624cf6fd02353bc",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191027en",
+      "path": "nrc/2019-10-27.html",
+      "sha256": "d108bbfcc8c9863656c66111555c15abd49d7ab2499a3b33750935030498ae6e",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191028en",
+      "path": "nrc/2019-10-28.html",
+      "sha256": "36b6230691a7d31a63ac0ea7043535e84c40cb4e1dafa65848d008591834c32f",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191029en",
+      "path": "nrc/2019-10-29.html",
+      "sha256": "c163ab0dcbbc7b44c2b90c62d5cf4ca3d372cee634f75949d33401335c3e1fea",
+      "kind": "NRC report",
+      "event_headers": 5,
+      "parsed_power_reactor_events": 3
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191101en",
+      "path": "nrc/2019-11-01.html",
+      "sha256": "34090346fd6d020627dae5fc10d89b44108f4b69c6f0f644769baffce3f6985c",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191102en",
+      "path": "nrc/2019-11-02.html",
+      "sha256": "0043ddef704e4094bd3bf9e6c158262c2f4f8827b6a50cf2f99e2cc811e5c4e5",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191103en",
+      "path": "nrc/2019-11-03.html",
+      "sha256": "ee2820f22b045e68a197fcdedf312ebaaeba5ec39a1d614a25486c2d447b17d6",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191104en",
+      "path": "nrc/2019-11-04.html",
+      "sha256": "9fd246fa6e18463ac7f2073ec6cafab92d8567ea8de5813c5a26c89221668ecb",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191105en",
+      "path": "nrc/2019-11-05.html",
+      "sha256": "dd7fb871d7ed3c893dbc9387dc191e68da7c910100c1a16c01fcdea4452ee3ea",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191106en",
+      "path": "nrc/2019-11-06.html",
+      "sha256": "8efd5c4222eeecb5b3abfa13525d8f9c0d75ce48a5203db588e8d493fcb95e2b",
+      "kind": "NRC report",
+      "event_headers": 5,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191108en",
+      "path": "nrc/2019-11-08.html",
+      "sha256": "b118eb5c4ca12c6ba15737ee8fc12bd37f737d09f1417c91b4a8ba52d73f2bb0",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191109en",
+      "path": "nrc/2019-11-09.html",
+      "sha256": "84ebb6a9709d688849a34fce6523175dad2e51975cb287bc45bbdfc0548144bf",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191126en",
+      "path": "nrc/2019-11-26.html",
+      "sha256": "f5b9aed3a3fd25182deb89700fc661998bfac677fd1aa881386897084189e494",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191127en",
+      "path": "nrc/2019-11-27.html",
+      "sha256": "9227d46c7fc1bc661f6742a9181ac3353496e883d3ff95c43e1fb2528a39031d",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191205en",
+      "path": "nrc/2019-12-05.html",
+      "sha256": "b254b37c542dacda0d0a50ef899230f768970d0046a83ff96f3d4ad379f65b28",
+      "kind": "NRC report",
+      "event_headers": 5,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191206en",
+      "path": "nrc/2019-12-06.html",
+      "sha256": "c306778e72b70d0da48d54cac28c9d7d8a566cf53683eb6ead07c8192e26330e",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191219en",
+      "path": "nrc/2019-12-19.html",
+      "sha256": "76f045ea470d2cbe0b2b6b65446d6d3668c5eccc8cf9923e8a2e40f886918166",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191220en",
+      "path": "nrc/2019-12-20.html",
+      "sha256": "2e6e67c03e0ed073686df6ac7dc4f839212cda19d732af5351c1feb0f8012204",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/index",
+      "path": "nrc/index_2020_0.html",
+      "sha256": "cd01b7f3767c4e347a434095732edfc2ef59e93494cc580fd4e86de82efeab2b",
+      "kind": "NRC index"
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200109en",
+      "path": "nrc/2020-01-09.html",
+      "sha256": "1e0bdfabd48495ff2b01979f19d6ac34cc08f69aa175b0492a565580dcae396c",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200110en",
+      "path": "nrc/2020-01-10.html",
+      "sha256": "e68db4ee81ff0582e70a08aaffc471f3fe287dc9378713c9dc0ffb86b4525d17",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200112en",
+      "path": "nrc/2020-01-12.html",
+      "sha256": "22d3bc0883c59e8e985dda471c354e2335fb42205073aa518c463efb5ea2b8a1",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200113en",
+      "path": "nrc/2020-01-13.html",
+      "sha256": "d90670df4873206d9db16f082e06cc5592aecaca4cba67ace1cbeedc72d2fe92",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200114en",
+      "path": "nrc/2020-01-14.html",
+      "sha256": "252406a985eaf3f5b78cf7131cd9c2bb36b6d720a80681f07722cf33db9b8a8a",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200115en",
+      "path": "nrc/2020-01-15.html",
+      "sha256": "de724f4337ffeac369e68a7f0044f09cb5cd1658a9939358aaaccde09b57a340",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200206en",
+      "path": "nrc/2020-02-06.html",
+      "sha256": "c5fcc3ce834b3eabae3da9971d47543206d801c606dbfb730ffdcc9f3f64010a",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200207en",
+      "path": "nrc/2020-02-07.html",
+      "sha256": "c6d7b98442086f1a4f445d38a0bbebfc678d2428324e4c3240c3371883f7577e",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200211en",
+      "path": "nrc/2020-02-11.html",
+      "sha256": "7e21ab9414e7108e23eba10327ed70b7c59fdec9b73c7d243c4396c75456b6c3",
+      "kind": "NRC report",
+      "event_headers": 6,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200212en",
+      "path": "nrc/2020-02-12.html",
+      "sha256": "7d165b31ba8c38948427b981a854c6d061c0a0821e28bf9b5fde536565e31d9a",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200213en",
+      "path": "nrc/2020-02-13.html",
+      "sha256": "97b1c2a211e893f0bfa340b03c09b3d4e5a8f73212a929540237cae603b47541",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200214en",
+      "path": "nrc/2020-02-14.html",
+      "sha256": "60b9f845a5c533fdba8779f6a5a078eba0d2e2b50ebf4a085f84a85d448c06ea",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200227en",
+      "path": "nrc/2020-02-27.html",
+      "sha256": "7a044bab824f9e88215cf264b7f9b97ed5ac235a6f36ecac8206e2de3331ab56",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200229en",
+      "path": "nrc/2020-02-29.html",
+      "sha256": "e1ec807f2cd158370e066f0b86c11c003b87fb49523672d1ce33c09bacb69dcb",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200319en",
+      "path": "nrc/2020-03-19.html",
+      "sha256": "7c979da7b91d18626a7ae2c1e639762b994d5e30357712227a6adf1f6634f015",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200320en",
+      "path": "nrc/2020-03-20.html",
+      "sha256": "b68bfd104caa929c7362ce13dd0b96c81127de7e2d0ea48b15d0e29d8611c5f6",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200321en",
+      "path": "nrc/2020-03-21.html",
+      "sha256": "bf9ba92b397080f7c1a8dbb104e782518b5aff6fe3f1c1055321aab376dbc8bb",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200322en",
+      "path": "nrc/2020-03-22.html",
+      "sha256": "833d9d24072df0b790fe144124b647443dee63cd1917842e46ea43445d09eb92",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200323en",
+      "path": "nrc/2020-03-23.html",
+      "sha256": "01d26398bd29783ea7e8dcd31628546e900eae500527158846bbaa04dcffe0e7",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200324en",
+      "path": "nrc/2020-03-24.html",
+      "sha256": "5105aabd91c6b9ed5fe13c7f4d7ece04fce6ebbf32be54ff2044ed7b00aff41c",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200325en",
+      "path": "nrc/2020-03-25.html",
+      "sha256": "fc0881c8cf3c2a48688ed0eec507877746e2e0bf6c0fdcbd46abd8ae2f98aec8",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200326en",
+      "path": "nrc/2020-03-26.html",
+      "sha256": "eaad0263aeb8b1a319eb52e92fdebb3b1a6a89a07cd43cb99a68e558d22f42e0",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200331en",
+      "path": "nrc/2020-03-31.html",
+      "sha256": "ef7e6db51df05033a69813fcc14cae79b4af5ad40801c3216a2af772cc5521e0",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200401en",
+      "path": "nrc/2020-04-01.html",
+      "sha256": "6eff08c188a27a06d42711fee25c5805a986f4c0a67d2caf0d86b077f8a643b2",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 3
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200402en",
+      "path": "nrc/2020-04-02.html",
+      "sha256": "3174762ca730073a6199dee5fb20dd308a6118a50046aa141a364aa6d0235205",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200403en",
+      "path": "nrc/2020-04-03.html",
+      "sha256": "0b0d10bd73c3bac82e53b371964156fe4572a2f1d80b26acd0c9eba9ba6f0b73",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200405en",
+      "path": "nrc/2020-04-05.html",
+      "sha256": "34adc3085eff87b6c858f43257e99db3eafdcc2765dec2f4ea1828622db7e524",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200406en",
+      "path": "nrc/2020-04-06.html",
+      "sha256": "e23237eaed3ddbae33a8a4e6c8947e5df917bf76c52086cb92bbec7381997e28",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200407en",
+      "path": "nrc/2020-04-07.html",
+      "sha256": "3ed5ad57fa16a2c7b7356ef6ab162192a3f7f07ad66bc2a672ba19ec9959b602",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200408en",
+      "path": "nrc/2020-04-08.html",
+      "sha256": "c3086a80ec2f02e8d383615a42987167445c8d5d60704ab4c1e7c744d99b982c",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200409en",
+      "path": "nrc/2020-04-09.html",
+      "sha256": "3d00302d947bd3581ce424b6045caef586293204d69347f981c9f3941daf2315",
+      "kind": "NRC report",
+      "event_headers": 5,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200410en",
+      "path": "nrc/2020-04-10.html",
+      "sha256": "1e91dbf0c331175784d4a1d6e0e18f91960e870375a2c2b24745000b2122fe2d",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200413en",
+      "path": "nrc/2020-04-13.html",
+      "sha256": "90e06e7c1eadf6424923b2e3f6931e0598cb68fe72111cb943a941594dd5ff54",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200414en",
+      "path": "nrc/2020-04-14.html",
+      "sha256": "f69597598c3b584989ede76ed2367a6be8512fb79dde3d632d80c712c514560e",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200415en",
+      "path": "nrc/2020-04-15.html",
+      "sha256": "65b8735f88a632fc0fa6a7ecddc6a07476cc8d3fde958e801b284e604d4f7ea9",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200501en",
+      "path": "nrc/2020-05-01.html",
+      "sha256": "33cde4e580908a835f1fac6c377fe161af24e30d2f5d8111313d7b49bcf8a9e5",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200503en",
+      "path": "nrc/2020-05-03.html",
+      "sha256": "0a3f8e60a36a79e488d9e792175b8281f900f954dfc043658d5104b508a11045",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200513en",
+      "path": "nrc/2020-05-13.html",
+      "sha256": "0ee3f27bc96d4e716ed168d9db6aacb84e4df452da327eb26b083eccd9cb5f39",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200514en",
+      "path": "nrc/2020-05-14.html",
+      "sha256": "ce1ad04f1192d8f742436c984d0a4285d0e00cbbece1e41f38a470388d03d85b",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200515en",
+      "path": "nrc/2020-05-15.html",
+      "sha256": "f4c27c9a27cb4b85f76973286a989962b7c73489ab74d6478d204fb48f804644",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200518en",
+      "path": "nrc/2020-05-18.html",
+      "sha256": "75bbcca6b0cd9712547aa5417a4885e778fd61d073440d733a467a8168855084",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200527en",
+      "path": "nrc/2020-05-27.html",
+      "sha256": "3960e0b44dd00b83d84616170b6811fc3efae3e0af4cb6d1b8973c26bb0487b4",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200528en",
+      "path": "nrc/2020-05-28.html",
+      "sha256": "7548349ba6138a03b00b4941b9fb687c93d24135308cdb82c56a121b901ae176",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200529en",
+      "path": "nrc/2020-05-29.html",
+      "sha256": "7330fb580e69acba25851f2c4358b55cf2c1161c4b58d0dcb8aa01a7a63d9349",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200530en",
+      "path": "nrc/2020-05-30.html",
+      "sha256": "d95b7c757466d4a738b2c65450aabe5afc4d1f4a21651f965a929d8e93c801b4",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200601en",
+      "path": "nrc/2020-06-01.html",
+      "sha256": "ed85b02c9777edfa9a3882454d8c9f2761d1209672295ae8a391ba279fbf73b2",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200602en",
+      "path": "nrc/2020-06-02.html",
+      "sha256": "51b9744de062f6a0e05d0f6c72aff00cc79c44c5dfd0f68e66d658f82132f313",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200603en",
+      "path": "nrc/2020-06-03.html",
+      "sha256": "484769b54c5b8c8b43c8a0780e1e2f028c5759d00412230fc09160c3c1b99f45",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200604en",
+      "path": "nrc/2020-06-04.html",
+      "sha256": "6b633ca71f223b7383990edc55396eed80cd3dd4abbdc1c2c1ed10c5e6bf505c",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200605en",
+      "path": "nrc/2020-06-05.html",
+      "sha256": "5cf7c946f08dabf70de00bbcfe560bea546f582f7b50edbd3015b76fcf099374",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200606en",
+      "path": "nrc/2020-06-06.html",
+      "sha256": "cdcbdd5a567390df33ba512352a350a73ed202e5b8bff22ccb611a79e7904824",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200629en",
+      "path": "nrc/2020-06-29.html",
+      "sha256": "4a942daa5e1e1972a69a93385f03d5ce6cd5489909f1597de8d7dc9141a4a6cc",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200712en",
+      "path": "nrc/2020-07-12.html",
+      "sha256": "fe1e0f9388161d9bd04647e784c9c424c07caa4f4405397611e5087d16f759ed",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200713en",
+      "path": "nrc/2020-07-13.html",
+      "sha256": "775bdc71e86c910dced6412bf9e07e62010f46c73dadd2d923572c9294b82ba2",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200714en",
+      "path": "nrc/2020-07-14.html",
+      "sha256": "f6c23b0aebcc86ddf808c9e8302f5fd7753c8d43038d91a8b069304e7017fb04",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200715en",
+      "path": "nrc/2020-07-15.html",
+      "sha256": "634d6e07e152dc30b057fadc25d64aabbb0483c5c871c436464882e478051c8c",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200717en",
+      "path": "nrc/2020-07-17.html",
+      "sha256": "92d644ec2e8a1dccf37ba276ef51dd8f1265645b68b348c7e1da575614d66f45",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200719en",
+      "path": "nrc/2020-07-19.html",
+      "sha256": "811887fece14e74cd5e11576f3cceb9701376912ef72312704fe05b11d8ccad8",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200720en",
+      "path": "nrc/2020-07-20.html",
+      "sha256": "559b93f1e9afed791bb31f6d70ce84971b04de5c7f072d1c224be3088464ef83",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200721en",
+      "path": "nrc/2020-07-21.html",
+      "sha256": "0968749fe966cba3ae7fc92b3b53cab7acae367884a22b7d63b62c46b14ed60b",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200722en",
+      "path": "nrc/2020-07-22.html",
+      "sha256": "a664ae6b89dc9a3d7d35d24eb553c7197e35b51968b8b1424337d611558cbc83",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200723en",
+      "path": "nrc/2020-07-23.html",
+      "sha256": "9afb5202ada6a32d0ae861994f2a0f092a29403377e50ab381668de055b0d2ce",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200724en",
+      "path": "nrc/2020-07-24.html",
+      "sha256": "c0946cdf073583b7b7855829e560d0e34bd256f162ec8f579be9dcdb22db5fd7",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200725en",
+      "path": "nrc/2020-07-25.html",
+      "sha256": "e66ae475f69cfcee053e75377decde83581028cf5fba4234331cfe30f8f5fd2c",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200727en",
+      "path": "nrc/2020-07-27.html",
+      "sha256": "de012b3d862192a4cdf7435f2ceea26e285e5252d42e2d12c4b95a1688709f22",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200728en",
+      "path": "nrc/2020-07-28.html",
+      "sha256": "f64e716d65336fc10553b5ee549b2bad6477ada26b5257c0d420bbf5d612ea00",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200804en",
+      "path": "nrc/2020-08-04.html",
+      "sha256": "02f07d7de83e910a8046721ce5fb8e7bdd44b70018fa306ce798cfdf7e7e1819",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200805en",
+      "path": "nrc/2020-08-05.html",
+      "sha256": "5c4ff6bc3d79de9d2b3c7ea7151e57d22477a43893db1e2dd96bae9e0b9d3aed",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200806en",
+      "path": "nrc/2020-08-06.html",
+      "sha256": "7fc984bf740d6626a29c9ed45a72a84f594962cabf440eca75a9b124cfd99a36",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200817en",
+      "path": "nrc/2020-08-17.html",
+      "sha256": "b5e7755fccb6776e61e886eddd98e9e183e9a29569d0ad0c0cf81260b320b527",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200818en",
+      "path": "nrc/2020-08-18.html",
+      "sha256": "55644afd644f007d2c3be5f29b49f92a2ef6ae7078d53bbd3ac9cbfb36763aff",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200819en",
+      "path": "nrc/2020-08-19.html",
+      "sha256": "07bd5e8843566b77133202c49a217083d41ce401ce538d7fee33c1caa613d064",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200824en",
+      "path": "nrc/2020-08-24.html",
+      "sha256": "fda7ce70881f6c3b941716a60df61ba084668bd48cda4bb1a9835d5dc1e8cec9",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200825en",
+      "path": "nrc/2020-08-25.html",
+      "sha256": "baea01f0f4e523a735877a189f9aad7d5b7ae0257988011030babb347f4352cd",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200826en",
+      "path": "nrc/2020-08-26.html",
+      "sha256": "5b663482cf85a394e43a29e005f37df1218bc83182d4a499f4c8f34417ac491a",
+      "kind": "NRC report",
+      "event_headers": 6,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200827en",
+      "path": "nrc/2020-08-27.html",
+      "sha256": "032437a40d903a6b58207a965ebebd97540d399d9ad30d06545a5be4d34aa3ff",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200828en",
+      "path": "nrc/2020-08-28.html",
+      "sha256": "89b4eb0085f19483b33e04f47cd2babec5d7f0faca22b2d2df76e3b9dc2853f9",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200829en",
+      "path": "nrc/2020-08-29.html",
+      "sha256": "997364d4dda0da458f6546ae7e3f52db8a5a964d74b7453d1f2e18bc1f50c609",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200830en",
+      "path": "nrc/2020-08-30.html",
+      "sha256": "8078af3d8dbcfb880bb25f2197351e578d1903d4d4a5648b186948b97e3f14ba",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200907en",
+      "path": "nrc/2020-09-07.html",
+      "sha256": "c5cc4b54b301b7944f81908582fa9979cf73a9b376553f5590ba424a185eefed",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200908en",
+      "path": "nrc/2020-09-08.html",
+      "sha256": "a7b8d6e5d8250d9970d2443c7fac73a552ad893ea8983f8ee64f857743a117a1",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200909en",
+      "path": "nrc/2020-09-09.html",
+      "sha256": "0843d1004e016acfc377928c6de83510a70644f611c4f275757ad9e2773ba77b",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200910en",
+      "path": "nrc/2020-09-10.html",
+      "sha256": "99338b54c1d12fc3312788abecfdb944e88d1687f33ae5e9dd7cb92347001b21",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200911en",
+      "path": "nrc/2020-09-11.html",
+      "sha256": "b5a39d3b4aa731621f669f173a3d9976676df61a48ab1a139b3e598afd54ba01",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200912en",
+      "path": "nrc/2020-09-12.html",
+      "sha256": "9848775b842b659dad3cbfc361ec89bf60a1f8ed80ac119b3d42ef200eae5ad6",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201014en",
+      "path": "nrc/2020-10-14.html",
+      "sha256": "edb5c7c6866ab628efae2457298113da6ec6a82aca25ea9a6ef7f611eb57840a",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201016en",
+      "path": "nrc/2020-10-16.html",
+      "sha256": "0380e33ee64fa666acdd6d6ca5858779b8a2035d7f6a592224b19bf329dfcbb7",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201022en",
+      "path": "nrc/2020-10-22.html",
+      "sha256": "94520eadf4ce458f1b0013686f5edf1f1434c0dad0dd71641586c597a1be763e",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201023en",
+      "path": "nrc/2020-10-23.html",
+      "sha256": "3bde546276fce811829dd9dbabea7f3ba9b7c8c59c2f792bc6d29b549db1233c",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201027en",
+      "path": "nrc/2020-10-27.html",
+      "sha256": "9cef22a3d7ce3cb4f60ec74b9cdcb9ad76bbf7341768d971ce80802ad621008a",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201028en",
+      "path": "nrc/2020-10-28.html",
+      "sha256": "2681f46699efe3340463411eeadce4a9f91dabed1d5fd5bb94838a6c7c08984d",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201029en",
+      "path": "nrc/2020-10-29.html",
+      "sha256": "9a159c1475851cfaefc26be3c3be4ab1aee6097db2c2299cf497628ca18fbfbd",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201115en",
+      "path": "nrc/2020-11-15.html",
+      "sha256": "3c99f8da892b5036bc8d3e2a99fb4e168163884e37214606898723c509323dac",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201116en",
+      "path": "nrc/2020-11-16.html",
+      "sha256": "8714b653416811669da9308003a6ec13e56c56006f414f4815e42d1f57cb2bc5",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201118en",
+      "path": "nrc/2020-11-18.html",
+      "sha256": "37ee63933fbe954a42def3a0d8cc8d41873968b01d63b395b4b73fac47c96e1c",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201123en",
+      "path": "nrc/2020-11-23.html",
+      "sha256": "62a668cd8ce913d87446bf02b6c1350c75141c45d233d3c8d1a528a6db060ee5",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201130en",
+      "path": "nrc/2020-11-30.html",
+      "sha256": "bf0d0d62bf8e7a540f41f72d7b45961f1fe15d888e06cef7750f2bbe2aa9dfa3",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201201en",
+      "path": "nrc/2020-12-01.html",
+      "sha256": "472a50b476eb2a18d55c911cbfdadfccf011cfcb2ce3414e92ac05b01b2ed3f2",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201202en",
+      "path": "nrc/2020-12-02.html",
+      "sha256": "3846e0729c2d717784742d50347883d7e18ce2b908802c800b242083a8e90ca3",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201203en",
+      "path": "nrc/2020-12-03.html",
+      "sha256": "2cc617bab28d5747a21e33ab6938eaaa297a2fdaefb38e327ee9cd22ade178e5",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201208en",
+      "path": "nrc/2020-12-08.html",
+      "sha256": "d491eb6689081b622cce5a66f6fbfce31506a79c7ac8668e8c826a295c716112",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201209en",
+      "path": "nrc/2020-12-09.html",
+      "sha256": "bed42d39ed78720c56ec034d9a9f8c42b967918babb4d2a40675097fc9dbd246",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201210en",
+      "path": "nrc/2020-12-10.html",
+      "sha256": "148b250f8cc507f1de415318b7f1b02dd1493ee7e35b93e97f8c47f46e06ed47",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201216en",
+      "path": "nrc/2020-12-16.html",
+      "sha256": "0fadc8161da2e4606335a3d65865d5ce86489a87538518a6fafe8fa5bb4022fb",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201217en",
+      "path": "nrc/2020-12-17.html",
+      "sha256": "320f5442872e34227f7aa9a739e339eaff7b9e78179ec22798f6a91ec01c1716",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201218en",
+      "path": "nrc/2020-12-18.html",
+      "sha256": "ad50b86d3bdb1aa574a50747f6a41dfb5dabdd945eeb3ea01a7135c2b83c4c8c",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201219en",
+      "path": "nrc/2020-12-19.html",
+      "sha256": "e4d319a843a89b4ff96778ef967fe9988b092537e9ee6cfdb523295bd5718407",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/index",
+      "path": "nrc/index_2021_0.html",
+      "sha256": "c90370f372936b140468da2a53c4ad8e2aa0f5350c98754d80990fc572cde89f",
+      "kind": "NRC index"
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210108en",
+      "path": "nrc/2021-01-08.html",
+      "sha256": "ccc1504158d5ffb7e374729740efd4090c9bc933c645f8ef6e9a8fbb20e58135",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210111en",
+      "path": "nrc/2021-01-11.html",
+      "sha256": "5cb1e3bc6d542a7603281f92329a6e4b718b93f5deacb6c3cd112068059c8864",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210211en",
+      "path": "nrc/2021-02-11.html",
+      "sha256": "189734d45e7d698e561161c1a7a8adf26f964c51012c62f1faef6df8c5196c00",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210212en",
+      "path": "nrc/2021-02-12.html",
+      "sha256": "79e3fce09f8e2262255755930bfd0bd8ce1402e70bcb4dffb901b07e9a844d8b",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210213en",
+      "path": "nrc/2021-02-13.html",
+      "sha256": "a54e5f2dd18fdb584b9a53de46b00dbe6713605a58d0cce02606006e03d3f2d6",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210215en",
+      "path": "nrc/2021-02-15.html",
+      "sha256": "925dfa5d7bfc67339d5509ec49c328479529103505d7810d14362639228be7e6",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210217en",
+      "path": "nrc/2021-02-17.html",
+      "sha256": "ee43d4edf5146d11f4325f22450634607cea07259dce0fe253b3278901e9e12f",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210228en",
+      "path": "nrc/2021-02-28.html",
+      "sha256": "2d113951f65a0bbe931c69931b5c35c3f69fd48a72c426135de5b4e954f51645",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210301en",
+      "path": "nrc/2021-03-01.html",
+      "sha256": "3e89342f2712b7a438a7fb4d841dddbed118132a3f0995ffce03619c3b72f093",
+      "kind": "NRC report",
+      "event_headers": 5,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210302en",
+      "path": "nrc/2021-03-02.html",
+      "sha256": "734c831126edc3d7114510df67b30ce8d03b5a81a93554611ffb59232b40d4a6",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210318en",
+      "path": "nrc/2021-03-18.html",
+      "sha256": "3cf9c114897ca94abecc902e977bcc06c6788a064d503fbcef17b64ab13b512a",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210319en",
+      "path": "nrc/2021-03-19.html",
+      "sha256": "9a4a5acf73f4cfe15abd22dd3004a9b6841afc8a4ad89204df8851a278df510f",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210321en",
+      "path": "nrc/2021-03-21.html",
+      "sha256": "534efc55844a400e55c1735375ef3c4702861a479d18f440eafb12a77629c2b9",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210425en",
+      "path": "nrc/2021-04-25.html",
+      "sha256": "a2455b4b631d310a962ad0c18f0d3c2d382295dedd927762ef97146131b4fe5e",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210426en",
+      "path": "nrc/2021-04-26.html",
+      "sha256": "0a0cbfb1da065d12b5efce989e69efe287649a12db5756fe9808885954a65e3a",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210427en",
+      "path": "nrc/2021-04-27.html",
+      "sha256": "d2243d2bbb648f9e98a631f5ec963946ef7e6e99bc27e5a3e1af59dd18d57ac6",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210428en",
+      "path": "nrc/2021-04-28.html",
+      "sha256": "7ae34640ae335a054048619d96ea2c0aa77046d9900f04a14dde47715bf45be0",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210510en",
+      "path": "nrc/2021-05-10.html",
+      "sha256": "317f42ca1388f895a43464bedd6f3ac616c3cf42d59d253015aa022905287258",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210511en",
+      "path": "nrc/2021-05-11.html",
+      "sha256": "f2ac17d8c8812a2189ea09f3aa8c82de8b4ff3d9bd74b1a9ddeb9e25ec7c9bba",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210512en",
+      "path": "nrc/2021-05-12.html",
+      "sha256": "a0beb853f073ffad6c8701eacc95ca228dd6bea92e7c72212dfd21a76d3debe5",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210513en",
+      "path": "nrc/2021-05-13.html",
+      "sha256": "54fdfcacd86ccbf631e9c0d27bd8e0ba072ed9a9af12435171c531c6e4b1f646",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210627en",
+      "path": "nrc/2021-06-27.html",
+      "sha256": "1de1f5fcb65ed09228efa0a38a273526d9e1909f411bf22f7805a798aa982f2c",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210629en",
+      "path": "nrc/2021-06-29.html",
+      "sha256": "29356b828ca7f3f821cb18a9bf89dbddbf3e72eda9f63c4de4aa7ec10632642b",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210630en",
+      "path": "nrc/2021-06-30.html",
+      "sha256": "0ff3ac173d57952f87d69689b76647948aa844b7aeadaa4cfcb32388d06fc352",
+      "kind": "NRC report",
+      "event_headers": 7,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210706en",
+      "path": "nrc/2021-07-06.html",
+      "sha256": "65e6bee7a0884e0dd4bf60bd1e2275adbb8d493025ceeae063e5741564e02ec6",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210707en",
+      "path": "nrc/2021-07-07.html",
+      "sha256": "bc868b541a849d60ab563df6c041f7bce885839846ee8a82647f55133ce59532",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210708en",
+      "path": "nrc/2021-07-08.html",
+      "sha256": "3a0fad6f9a6033d2d26d6013adab302b2f7d321a71c3c5e21a6e8912a3a37d81",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210709en",
+      "path": "nrc/2021-07-09.html",
+      "sha256": "e317d5be385d64cbf42dbb7c640530dae6b085bbc9f662639adac2da9841ffdd",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210712en",
+      "path": "nrc/2021-07-12.html",
+      "sha256": "4e77b505fd173d4f80b3f67439c346eddba83d0216c74e8706817aa54ee4866f",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210713en",
+      "path": "nrc/2021-07-13.html",
+      "sha256": "a4a39279a152e2297af9ef633ef9134bb04a283a6f444bb47642fb771a502671",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210722en",
+      "path": "nrc/2021-07-22.html",
+      "sha256": "81a08e91db4c0f6523bf657c976f3e13049125ee66670a2b063340388450f268",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210723en",
+      "path": "nrc/2021-07-23.html",
+      "sha256": "7d0b642c3c30e6b03f2fbe307fbd8e5d4402a9ab54a5cc771fd62179a0b14f95",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210725en",
+      "path": "nrc/2021-07-25.html",
+      "sha256": "b88969d54cc4a01d47cd52b881eb760f260584e60113f3ff19babedb3cc35e1a",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210812en",
+      "path": "nrc/2021-08-12.html",
+      "sha256": "8e74a2177e34cb08b8d0b8a055d4fe5548419439fb95cd9f3e1b4a4c91910b07",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210813en",
+      "path": "nrc/2021-08-13.html",
+      "sha256": "a1ad4b763fe9e315a4957885ab8ea44f49bd22a74384c721a1daf5e7e59f5fb2",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210921en",
+      "path": "nrc/2021-09-21.html",
+      "sha256": "beb030136de09275e9df01bbb2a4d318521af3b62460accd001e11738d911f7a",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211008en",
+      "path": "nrc/2021-10-08.html",
+      "sha256": "7edb871e7c2768329adbd4753ffc63de3e184152856841543d9deba3205e62a9",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211009en",
+      "path": "nrc/2021-10-09.html",
+      "sha256": "c52f84efe6e0da69fa505c39b3adb4a8067883b809d2e0afc87855634d438ed9",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211116en",
+      "path": "nrc/2021-11-16.html",
+      "sha256": "c4da32ff944d90f9673bdfe3f953bf320a837254e5f3484b0494d8521e8e9e09",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211117en",
+      "path": "nrc/2021-11-17.html",
+      "sha256": "411f81a9a216943cdc0dee1a22d36607ccca3e687984209ea3a407be695ba551",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211118en",
+      "path": "nrc/2021-11-18.html",
+      "sha256": "9fd80cf5b406646cd92372746545a3a73274ee55322cd37fc3a3d12afd589dce",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211119en",
+      "path": "nrc/2021-11-19.html",
+      "sha256": "bea53f45b0326348494bfc1c326c96dcf3bf5f1ad2198496975e1fdcb55ddfaa",
+      "kind": "NRC report",
+      "event_headers": 7,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211210en",
+      "path": "nrc/2021-12-10.html",
+      "sha256": "5be4c9e07c3f21b801e60bdb27d28cc567df1680eec4869c9c26cca11c01ee0a",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211213en",
+      "path": "nrc/2021-12-13.html",
+      "sha256": "d3c10f8ffa19143ba1ada1760e7137cab6a7942fb5036ee7c647fcf602c61ffe",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/index",
+      "path": "nrc/index_2022_0.html",
+      "sha256": "714f003d389602bc370cbf1a39fe16437d990a764085b3fb409a21ffbd06b3b6",
+      "kind": "NRC index"
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220103en",
+      "path": "nrc/2022-01-03.html",
+      "sha256": "70de14a34177a4b6ef1d7de60f92f429c78ee2c533257b9fc0c5a1ffa394acb0",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220104en",
+      "path": "nrc/2022-01-04.html",
+      "sha256": "ab7067042b1d9820021de54b59f61d746c4fa61f4f7b22e4ed5b99437c9b6ddc",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220105en",
+      "path": "nrc/2022-01-05.html",
+      "sha256": "93719a7be205991bbf96d9ee78935e4729b1c1b2116e2ea879afb9801586d6b8",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220108en",
+      "path": "nrc/2022-01-08.html",
+      "sha256": "c7fa86c834d73273458c3e596c5bc143273944ac5be3147b7bbbc2f681f13b11",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220110en",
+      "path": "nrc/2022-01-10.html",
+      "sha256": "cb9fa07605be4b55271cb210cf50ddd4d7f81a32f74a2e72cd2d559888f1bd3c",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220222en",
+      "path": "nrc/2022-02-22.html",
+      "sha256": "12f95ae57bb9af8eb15255bd5cdcf4c6a6f5422666efe31f4c4b861eebb8e008",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220223en",
+      "path": "nrc/2022-02-23.html",
+      "sha256": "051b0555ae7f037728731fbd6921c344328f38c6bde3c7cec4b320b0810ef9ae",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220224en",
+      "path": "nrc/2022-02-24.html",
+      "sha256": "ee5cee8ad77243e3a9672b4ca51781ad853961eedc61acb0a1bbb9f8f3e8125d",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220225en",
+      "path": "nrc/2022-02-25.html",
+      "sha256": "f2d9fdb4cbd68f28c893bd36805b467657ca5319714b97229a0e0919fc24ef8d",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220302en",
+      "path": "nrc/2022-03-02.html",
+      "sha256": "fd8ac43dc3d5d5d881a6a245a9a9a9176b9117266cf65dc6f1a5d1f4e19e3fd0",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220303en",
+      "path": "nrc/2022-03-03.html",
+      "sha256": "8cc90992c2cec75784c1aa639d97356e53470517f1ead652c35e3458fc481f17",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220304en",
+      "path": "nrc/2022-03-04.html",
+      "sha256": "82f7aad498273ff5dc0e4a69e1179be3b4f246ff1b6aec083be85698c29d3faf",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220305en",
+      "path": "nrc/2022-03-05.html",
+      "sha256": "5759be406f02c61dacae25f9b62f89c1a81b8d7fae7c84d96719efb647ac8250",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220428en",
+      "path": "nrc/2022-04-28.html",
+      "sha256": "0460dd2921ed7a547f2a3dc068b3ed4f2be1a8d6e00827d88faced9a949cae73",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220429en",
+      "path": "nrc/2022-04-29.html",
+      "sha256": "782f14e3c977fdf6acb7f3ed2f470079dc60532d96cb71c82b53884284c45ad5",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220501en",
+      "path": "nrc/2022-05-01.html",
+      "sha256": "6fc161ddaa3edc3f8a46d91a051aef9fb3cc10e40106683fccbd24c87dba886b",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220902en",
+      "path": "nrc/2022-09-02.html",
+      "sha256": "dcdf181defeb05f88079e3b69e065b38a66e2dfbed7f52987e4082dc1bd8a42e",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220904en",
+      "path": "nrc/2022-09-04.html",
+      "sha256": "e9960ef5d13d63878af5db6aceaa6dd8a489c79d014520fbbfc411f9e3dd78e6",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220928en",
+      "path": "nrc/2022-09-28.html",
+      "sha256": "ca49e9f1079ffe433cb0b1ab6f42a4b065e8d6507056f54b3fa2959607ee2804",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220929en",
+      "path": "nrc/2022-09-29.html",
+      "sha256": "581794280105eabedca0ab4e41f36c042d7817cf5d39baa59ebbf00931a97dc5",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220930en",
+      "path": "nrc/2022-09-30.html",
+      "sha256": "5400a71f1ca998d9888610f50727bde47494d9be5aac1a0be72ceb5debe6834f",
+      "kind": "NRC report",
+      "event_headers": 5,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221003en",
+      "path": "nrc/2022-10-03.html",
+      "sha256": "01afa157b0c455b7733c55f228cbbee70a3838319377402cfaa628b44ef5b129",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221104en",
+      "path": "nrc/2022-11-04.html",
+      "sha256": "c38cb4ed049a0f0c4173d0442e9ac2577ba2339655ba39e78cfce941ad26e46f",
+      "kind": "NRC report",
+      "event_headers": 5,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221105en",
+      "path": "nrc/2022-11-05.html",
+      "sha256": "816d9fe3e8d523c19e40380702904edc55c9b39b9c6c2be5f9592cc045d522e4",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221130en",
+      "path": "nrc/2022-11-30.html",
+      "sha256": "2328ee7746f67ab9cc4d52800845bcde7f6f79e8eb106f84f066361b48f0965f",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221201en",
+      "path": "nrc/2022-12-01.html",
+      "sha256": "e5803ab5a15200709df09edeb6c7c10cd7ebeb5877bcea15df926efe0228e712",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221202en",
+      "path": "nrc/2022-12-02.html",
+      "sha256": "96afdac2c581b398fddbdc415c70efbb23e5edca80eb4344ff5a0695b188bc63",
+      "kind": "NRC report",
+      "event_headers": 3,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221203en",
+      "path": "nrc/2022-12-03.html",
+      "sha256": "846f4cd4f49a1a693588f55d15274775e70a8dca9bd760430a872eeb7d844062",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221216en",
+      "path": "nrc/2022-12-16.html",
+      "sha256": "8a4ed49ad47904e1dd83dfa9e50d06b6273d6e273013d3b17ab79b682f17a868",
+      "kind": "NRC report",
+      "event_headers": 4,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221219en",
+      "path": "nrc/2022-12-19.html",
+      "sha256": "7e58b832f18ad8d02fe97ea2c040d8ba5dc0020e404fe1ca516ba7225213fc19",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 2
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221224en",
+      "path": "nrc/2022-12-24.html",
+      "sha256": "3665974351168b869b5e3ee0b2872667d22d912cd239cdb30a78e1c10333678a",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221225en",
+      "path": "nrc/2022-12-25.html",
+      "sha256": "4b6df395aaa1425dc4b34c0dad113b604a9404dd72c7f8ab6c69ecb76e8c2fb1",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 1
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221227en",
+      "path": "nrc/2022-12-27.html",
+      "sha256": "8a48a3dc97d7307a9335c6c7e88342eed6deb0a15d421434ddd319fd26d18466",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221228en",
+      "path": "nrc/2022-12-28.html",
+      "sha256": "37bf1d9080ecc2d03de173cf9c4d69311758a14d361fbcff573062934c272efa",
+      "kind": "NRC report",
+      "event_headers": 2,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221229en",
+      "path": "nrc/2022-12-29.html",
+      "sha256": "0842a87ff4c3a2ee7ecd1fb34be428338443935218723f39e6bca7a0e9470df1",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    },
+    {
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221230en",
+      "path": "nrc/2022-12-30.html",
+      "sha256": "ba4b100cc6ff183ab26265abb2b5b8ab6848ddcb36b4a802afaed373dcb5af3d",
+      "kind": "NRC report",
+      "event_headers": 1,
+      "parsed_power_reactor_events": 0
+    }
+  ]
+}

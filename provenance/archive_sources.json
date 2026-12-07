@@ -1,0 +1,38 @@
+{
+  "V102": {
+    "filename": "UPLOAD_THIS_GRIDVERI_V102_RESULTS.zip",
+    "sha256": "d6584acbf36cb8f53024eb30bab5bfd061993735324a40f29fa79f5cfa4277fe"
+  },
+  "V2": {
+    "filename": "UPLOAD_THIS_GRIDVERI_V2_RESULTS.zip",
+    "sha256": "1f15b90cc7186320fe4406ada79daab03e514cbf71999c63c8fc15876fe31ea4"
+  },
+  "V3": {
+    "filename": "UPLOAD_THIS_GRIDVERI_V3_RESULTS.zip",
+    "sha256": "56c481d070bf85096d0fae4b711e5f9cf3c8697fb6536475ff288ef10d1b6745"
+  },
+  "V4": {
+    "filename": "UPLOAD_THIS_GRIDVERI_V4_RESULTS.zip",
+    "sha256": "ed479fa0fec41e0e0dbf1aea7383fcac23febaee9c6c012590505c1c2dc91c8a"
+  },
+  "V5": {
+    "filename": "UPLOAD_THIS_GRIDVERI_V5_RESULTS.zip",
+    "sha256": "57cfa8c860d2512f49afdb2416b5538c3922ae20b9845b35cea8187d571c9c37"
+  },
+  "V51": {
+    "filename": "UPLOAD_THIS_GRIDVERI_V51_RESULTS(2).zip",
+    "sha256": "5c7933cd6662abeef3c16adf2c3a389c3e06a15fd60a61f4620ed265b7f0cb28"
+  },
+  "V6": {
+    "filename": "UPLOAD_THIS_GRIDVERI_V6_RESULTS.zip",
+    "sha256": "b45655771d0b0f7112beba44c2fb2c8fcba30ee46d124f63eb796f340bb60f6f"
+  },
+  "V7": {
+    "filename": "UPLOAD_THIS_GRIDVERI_V7_RESULTS(1).zip",
+    "sha256": "eef62f69cb7d426220a19de1242c08c59dd88a9d37daea4ca71e8db9956c7c59"
+  },
+  "Studio": {
+    "filename": "GridVeri_Research_Studio.zip",
+    "sha256": "e0d39364dfca13ae771c882b5cd9eb79757ce3f0baca022e0200ac427ea7c6da"
+  }
+}

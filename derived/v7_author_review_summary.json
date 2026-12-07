@@ -1,0 +1,9 @@
+{
+  "n": 128,
+  "counts": {
+    "Partly supported": 63,
+    "Confirm": 61,
+    "Reject": 4
+  },
+  "review_type": "Single-author, partly AI-assisted semantic assessment; no independent expert validation"
+}

@@ -1,0 +1,34 @@
+{
+  "version": "5.0",
+  "cohort_sha256": "3ff8cfcbb9467158b5bfb26c40c8cd0ae735bb7eedeec1f6ea3f86bc100d3636",
+  "sources_sha256": "7c591b7f37ce8f4417b8c5f904a1bd9d1fd48e2c3256e48f90714456ddf588b3",
+  "models": {
+    "qwen3:0.6b": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+    "qwen3:1.7b": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7"
+  },
+  "ollama": {
+    "version": "0.40.19"
+  },
+  "code": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "benchmark.py": "e215549d8f9bf6131255d2ac8d87be6134ab0d6d71de2d0d30deccdf5dbd5c2f",
+    "data.py": "b6d1b0ea7a5b257ad27c73c9d0e56bd73d7e29e84b67652e34e450e1a1e7d80a",
+    "engine.py": "c211d9070160d288b27b44089ca4e328856844f8c35e52aea3106ec871d7ce01",
+    "ollama.py": "6602ce775ee59d1f9e24430093c66749c142875601fbfd9c3c27ea204c53af11",
+    "run.py": "896dc79a4c18c49fe5b4a331c904b843bce8c24ba2afc12d463303d4cee564d7"
+  },
+  "methods": [
+    "always_weather",
+    "always_nonweather",
+    "keyword",
+    "logistic",
+    "direct",
+    "static",
+    "static_guarded",
+    "fixed",
+    "matched_rule",
+    "adaptive",
+    "no_grid",
+    "no_verification"
+  ]
+}

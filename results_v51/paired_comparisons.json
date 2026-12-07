@@ -1,0 +1,132 @@
+[
+  {
+    "model": "qwen3:0.6b",
+    "baseline_model": "qwen3:0.6b",
+    "baseline": "matched_rule",
+    "n": 96,
+    "month_blocks": 20,
+    "balanced_accuracy_delta": -0.052083333333333336,
+    "ci95": [
+      -0.12244897959183673,
+      0.011627906976744186
+    ],
+    "valid_resamples": 3000
+  },
+  {
+    "model": "qwen3:0.6b",
+    "baseline_model": "qwen3:0.6b",
+    "baseline": "fixed",
+    "n": 96,
+    "month_blocks": 20,
+    "balanced_accuracy_delta": 0.010416666666666666,
+    "ci95": [
+      0,
+      0.03409090909090909
+    ],
+    "valid_resamples": 3000
+  },
+  {
+    "model": "qwen3:0.6b",
+    "baseline_model": "qwen3:0.6b",
+    "baseline": "static_guarded",
+    "n": 96,
+    "month_blocks": 20,
+    "balanced_accuracy_delta": -0.04166666666666667,
+    "ci95": [
+      -0.1346153846153846,
+      0.045087802562885616
+    ],
+    "valid_resamples": 3000
+  },
+  {
+    "model": "qwen3:0.6b",
+    "baseline_model": "deterministic",
+    "baseline": "logistic",
+    "n": 96,
+    "month_blocks": 20,
+    "balanced_accuracy_delta": -0.625,
+    "ci95": [
+      -0.7151268115942029,
+      -0.533469387755102
+    ],
+    "valid_resamples": 3000
+  },
+  {
+    "model": "qwen3:0.6b",
+    "baseline_model": "deterministic",
+    "baseline": "keyword",
+    "n": 96,
+    "month_blocks": 20,
+    "balanced_accuracy_delta": -0.5625,
+    "ci95": [
+      -0.6618055555555555,
+      -0.4585106382978723
+    ],
+    "valid_resamples": 3000
+  },
+  {
+    "model": "qwen3:1.7b",
+    "baseline_model": "qwen3:1.7b",
+    "baseline": "matched_rule",
+    "n": 96,
+    "month_blocks": 20,
+    "balanced_accuracy_delta": -0.041666666666666664,
+    "ci95": [
+      -0.1061613475177305,
+      0.03
+    ],
+    "valid_resamples": 3000
+  },
+  {
+    "model": "qwen3:1.7b",
+    "baseline_model": "qwen3:1.7b",
+    "baseline": "fixed",
+    "n": 96,
+    "month_blocks": 20,
+    "balanced_accuracy_delta": 0.03125,
+    "ci95": [
+      -0.05102040816326531,
+      0.1254432624113475
+    ],
+    "valid_resamples": 3000
+  },
+  {
+    "model": "qwen3:1.7b",
+    "baseline_model": "qwen3:1.7b",
+    "baseline": "static_guarded",
+    "n": 96,
+    "month_blocks": 20,
+    "balanced_accuracy_delta": 0.03125,
+    "ci95": [
+      -0.04421768707482994,
+      0.10416666666666667
+    ],
+    "valid_resamples": 3000
+  },
+  {
+    "model": "qwen3:1.7b",
+    "baseline_model": "deterministic",
+    "baseline": "logistic",
+    "n": 96,
+    "month_blocks": 20,
+    "balanced_accuracy_delta": -0.40625,
+    "ci95": [
+      -0.4835692618806876,
+      -0.33217592592592593
+    ],
+    "valid_resamples": 3000
+  },
+  {
+    "model": "qwen3:1.7b",
+    "baseline_model": "deterministic",
+    "baseline": "keyword",
+    "n": 96,
+    "month_blocks": 20,
+    "balanced_accuracy_delta": -0.34375,
+    "ci95": [
+      -0.4348675640468953,
+      -0.251062925170068
+    ],
+    "valid_resamples": 3000
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "weight": 0.0,
+  "weight_grid": [
+    {
+      "weight": 0.0,
+      "balanced_accuracy": 0.8958333333333334
+    },
+    {
+      "weight": 0.15,
+      "balanced_accuracy": 0.8958333333333334
+    },
+    {
+      "weight": 0.3,
+      "balanced_accuracy": 0.8958333333333334
+    },
+    {
+      "weight": 0.5,
+      "balanced_accuracy": 0.8958333333333334
+    },
+    {
+      "weight": 1.0,
+      "balanced_accuracy": 0.8958333333333334
+    }
+  ],
+  "threshold": 0.5,
+  "coverage_gate_met": false,
+  "threshold_grid": [
+    {
+      "threshold": 0.5,
+      "coverage": 0.3541666666666667,
+      "class_coverage": {
+        "weather": 0.7083333333333334,
+        "non_weather": 0.0
+      },
+      "selective_accuracy": 1.0,
+      "balanced_accuracy": 0.3541666666666667
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.3333333333333333,
+      "class_coverage": {
+        "weather": 0.6666666666666666,
+        "non_weather": 0.0
+      },
+      "selective_accuracy": 1.0,
+      "balanced_accuracy": 0.3333333333333333
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.3333333333333333,
+      "class_coverage": {
+        "weather": 0.6666666666666666,
+        "non_weather": 0.0
+      },
+      "selective_accuracy": 1.0,
+      "balanced_accuracy": 0.3333333333333333
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.3125,
+      "class_coverage": {
+        "weather": 0.625,
+        "non_weather": 0.0
+      },
+      "selective_accuracy": 1.0,
+      "balanced_accuracy": 0.3125
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.2708333333333333,
+      "class_coverage": {
+        "weather": 0.5416666666666666,
+        "non_weather": 0.0
+      },
+      "selective_accuracy": 1.0,
+      "balanced_accuracy": 0.2708333333333333
+    }
+  ],
+  "selection": "calibration only; ties prefer less agent contribution; no test optimization",
+  "base_method": "v6_logistic",
+  "baseline_calibration_scores": {
+    "v6_logistic": 0.8958333333333334,
+    "v7_numeric_logistic": 0.8958333333333334,
+    "v7_text_logistic": 0.8958333333333334
+  }
+}

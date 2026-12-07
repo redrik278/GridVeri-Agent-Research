@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the released software version and DOI."
+title: "GridVeri-Agent"
+authors:
+  - family-names: Ahmed
+    given-names: Md. Redwan
+version: "7.0.0-public"
+repository-code: "https://github.com/redrik278/GridVeri-Agent-Research"
+license: MIT

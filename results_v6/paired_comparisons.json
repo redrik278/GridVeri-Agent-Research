@@ -1,0 +1,29 @@
+[
+  {
+    "contrast": "v6_hybrid - v51_adaptive",
+    "delta": 0.35,
+    "ci95": [
+      0.2652777777777777,
+      0.4253774680603949
+    ],
+    "month_blocks": 24
+  },
+  {
+    "contrast": "v6_hybrid - v51_logistic",
+    "delta": -0.03749999999999998,
+    "ci95": [
+      -0.08139534883720922,
+      0.0
+    ],
+    "month_blocks": 24
+  },
+  {
+    "contrast": "v6_hybrid - v6_logistic",
+    "delta": -0.025000000000000022,
+    "ci95": [
+      -0.07317073170731703,
+      0.02499999999999991
+    ],
+    "month_blocks": 24
+  }
+]

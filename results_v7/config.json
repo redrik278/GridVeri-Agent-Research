@@ -1,0 +1,52 @@
+{
+  "prior": {
+    "v51_cohort_sha256": "3ff8cfcbb9467158b5bfb26c40c8cd0ae735bb7eedeec1f6ea3f86bc100d3636",
+    "v6_cohort_sha256": "a472333304839480bbd40e8f170428a7a22b1f6618bdd537eecb6c8e71c7124b",
+    "v6_sources_sha256": "c4834f1bc3679cbf8a2acd757d3c648a6f1b68ee1582266d9f2a24634cb661e9",
+    "v6_config_sha256": "66d21603333bd5e14bb006340ec4e35d357ce8bf614fac7c4ad593631c57e924"
+  },
+  "cohort_sha256": "4f3bf5fac3d3d340717f8133666ca911fa8cf1844cd92fb3fa33bb004e531c28",
+  "sources_sha256": "cc8debd06a8a5e7602e1251d63c37369dcc0363f6d12394973747c4ee5ea69a4",
+  "models": {
+    "qwen3:4b": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "qwen3:1.7b": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7"
+  },
+  "ollama": {
+    "version": "0.40.19"
+  },
+  "methods": [
+    "keyword",
+    "v6_logistic",
+    "v6_hybrid",
+    "v7_numeric_logistic",
+    "v7_text_logistic",
+    "v7_static_no_nrc",
+    "v7_static",
+    "v7_agent",
+    "v7_hybrid",
+    "v7_selective"
+  ],
+  "weights": [
+    0.0,
+    0.15,
+    0.3,
+    0.5,
+    1.0
+  ],
+  "thresholds": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "min_calibration_coverage": 0.5,
+  "min_each_class_coverage": 0.25,
+  "old_test_dates_excluded": 159,
+  "test_n": 32,
+  "code": {
+    "gridveri_v7/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "gridveri_v7/campaign.py": "e711b34cca735ca72a9bb1f7a9e79f2fbe1a35928b1611c2e576fdea50f48b94"
+  },
+  "protocol": "V7 fixed residual holdout; development and calibration reused for tuning only; retrospective prediction, not causality"
+}

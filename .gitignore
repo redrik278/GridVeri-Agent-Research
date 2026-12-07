@@ -1,0 +1,7 @@
+__pycache__/
+.venv*/
+logs/
+studio_runs/
+datasets/*
+!datasets/manifest.json
+datasets_v*/

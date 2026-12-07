@@ -1,0 +1,36 @@
+{
+  "threshold": 0.5,
+  "coverage_gate_met": false,
+  "calibration": [
+    {
+      "threshold": 0.5,
+      "coverage": 0.3125,
+      "selective_accuracy": 1.0,
+      "balanced_accuracy": 0.3125
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.3125,
+      "selective_accuracy": 1.0,
+      "balanced_accuracy": 0.3125
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.3125,
+      "selective_accuracy": 1.0,
+      "balanced_accuracy": 0.3125
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.3125,
+      "selective_accuracy": 1.0,
+      "balanced_accuracy": 0.3125
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.2708333333333333,
+      "selective_accuracy": 1.0,
+      "balanced_accuracy": 0.2708333333333333
+    }
+  ]
+}

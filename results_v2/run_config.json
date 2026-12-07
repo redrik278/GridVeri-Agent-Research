@@ -1,0 +1,33 @@
+{
+  "protocol": "2.0.0",
+  "caps": {
+    "train": 3500,
+    "development": 80,
+    "calibration": 160,
+    "test": 240
+  },
+  "models": {
+    "qwen3:0.6b": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+    "qwen3:1.7b": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7"
+  },
+  "runtime": {
+    "version": "0.40.19"
+  },
+  "platform": "macOS-15.7.9-x86_64-i386-64bit",
+  "python": "3.11.9 (v3.11.9:de54cf5be3, Apr  2 2024, 07:12:50) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "numpy": "1.26.4",
+  "sklearn": "1.5.2",
+  "scipy": "1.13.1",
+  "source_sha256": "a263e540a33880a387472aab7f2d63736d6616922e02583d873af7ed4e715525",
+  "code": {
+    "gridveri_v2/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "gridveri_v2/cohort.py": "e1657aa951066d1d7744ca0526939e831b5d813295b1e9a234e40c5d8cf14b93",
+    "gridveri_v2/engine.py": "e3d31d1baab8af2a36b2ad9547348d58d49fac7a7a36c31766886df05c2703a7",
+    "gridveri_v2/run.py": "d0b7049cdaa05e79c369d64f1943592745a973ec2ed1a5c62cc0177ee58bb072",
+    "gridveri/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "gridveri/agent.py": "f4d41cdd3046120435e9027a71221b3054454c16d92cc2a9f428045b38f8346b",
+    "gridveri/core.py": "2ad144164123f9e38544effd7013d610df766f23240963b1c3314a70ddfb5993",
+    "gridveri/data.py": "1a2af2c535a48ed8830eee7a4fabfa7b308170288b015ca8b5fb38ccf13eabee",
+    "gridveri/run.py": "1d475aa59d4bf2f63666f9e5c72335eefe4eb3df5c2e2bf4d8ce2d35d604484c"
+  }
+}

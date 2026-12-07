@@ -1,0 +1,27 @@
+{
+  "version": "4.0.1",
+  "cohort_sha256": "7e9d3b7e07b9f9925ec68f1c2f0617c7cba9bda6f41fa8e0a28542a0b286258e",
+  "sources_sha256": "458b1ac54cc031ce0e06f3e1d2dfffdd5eb4a65ae9dbba3edf9a5a886bd7ae04",
+  "model_digests": {
+    "qwen3:0.6b": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+    "qwen3:1.7b": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7"
+  },
+  "ollama": {
+    "version": "0.40.19"
+  },
+  "methods": [
+    "direct",
+    "static",
+    "static_guarded",
+    "fixed_llm",
+    "proposed",
+    "no_outage",
+    "no_guard"
+  ],
+  "code": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data.py": "b6d1b0ea7a5b257ad27c73c9d0e56bd73d7e29e84b67652e34e450e1a1e7d80a",
+    "engine.py": "3c68433316533fec0f5a42866f3490147eca96a63ba6e22bd21bae0d85608f99",
+    "run.py": "8d493084955a93aa1cebe8b87190d578c19018f2ee05028b71bf59c784cfd915"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "cohort": {
+    "source_md5": "b47a454b0c7f2e8047e870d3167a157c",
+    "seed": 42,
+    "development": 3000,
+    "calibration": 80,
+    "test": 240,
+    "schema": 3,
+    "years": {
+      "development": [
+        2019,
+        2020
+      ],
+      "calibration": [
+        2021
+      ],
+      "test": [
+        2022
+      ]
+    }
+  },
+  "models": {
+    "qwen3:0.6b": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+    "qwen3:1.7b": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7"
+  },
+  "runtime": {
+    "version": "0.40.19"
+  },
+  "platform": "macOS-15.7.9-x86_64-i386-64bit",
+  "python": "3.11.9",
+  "protocol": "1.0.2",
+  "cohort_sha256": "41373de7c26f929181c93c160b827d10d5ef92bc9e14322a589dc244a8193638",
+  "source_sha256": "a263e540a33880a387472aab7f2d63736d6616922e02583d873af7ed4e715525",
+  "code_sha256": {
+    "run.py": "1d475aa59d4bf2f63666f9e5c72335eefe4eb3df5c2e2bf4d8ce2d35d604484c",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "core.py": "2ad144164123f9e38544effd7013d610df766f23240963b1c3314a70ddfb5993",
+    "agent.py": "f4d41cdd3046120435e9027a71221b3054454c16d92cc2a9f428045b38f8346b",
+    "data.py": "1a2af2c535a48ed8830eee7a4fabfa7b308170288b015ca8b5fb38ccf13eabee"
+  }
+}

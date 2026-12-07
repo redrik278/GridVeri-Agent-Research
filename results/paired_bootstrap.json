@@ -1,0 +1,210 @@
+[
+  {
+    "model": "qwen3:0.6b",
+    "baseline": "deterministic/persistence",
+    "paired_joint_success": {
+      "difference": 0.0375,
+      "ci95": [
+        -0.06521739130434782,
+        0.1040268456375839
+      ],
+      "month_blocks": 11,
+      "note": "Descriptive month-block bootstrap; dependence across months can remain."
+    }
+  },
+  {
+    "model": "qwen3:0.6b",
+    "baseline": "deterministic/analog_numeric",
+    "paired_joint_success": {
+      "difference": -0.025,
+      "ci95": [
+        -0.06666666666666667,
+        0.00966183574879227
+      ],
+      "month_blocks": 11,
+      "note": "Descriptive month-block bootstrap; dependence across months can remain."
+    }
+  },
+  {
+    "model": "qwen3:0.6b",
+    "baseline": "qwen3:0.6b/direct",
+    "paired_joint_success": {
+      "difference": 0.008333333333333333,
+      "ci95": [
+        -0.04318936877076412,
+        0.07042253521126761
+      ],
+      "month_blocks": 11,
+      "note": "Descriptive month-block bootstrap; dependence across months can remain."
+    }
+  },
+  {
+    "model": "qwen3:0.6b",
+    "baseline": "qwen3:0.6b/static_rag",
+    "paired_joint_success": {
+      "difference": -0.029166666666666667,
+      "ci95": [
+        -0.08333333333333333,
+        0.004464285714285714
+      ],
+      "month_blocks": 11,
+      "note": "Descriptive month-block bootstrap; dependence across months can remain."
+    }
+  },
+  {
+    "model": "qwen3:0.6b",
+    "baseline": "qwen3:0.6b/react",
+    "paired_joint_success": {
+      "difference": -0.016666666666666666,
+      "ci95": [
+        -0.03829787234042553,
+        0.010256410256410256
+      ],
+      "month_blocks": 11,
+      "note": "Descriptive month-block bootstrap; dependence across months can remain."
+    }
+  },
+  {
+    "model": "qwen3:0.6b",
+    "baseline": "qwen3:0.6b/fixed_verify",
+    "paired_joint_success": {
+      "difference": -0.008333333333333333,
+      "ci95": [
+        -0.01818181818181818,
+        0
+      ],
+      "month_blocks": 11,
+      "note": "Descriptive month-block bootstrap; dependence across months can remain."
+    }
+  },
+  {
+    "model": "qwen3:0.6b",
+    "baseline": "qwen3:0.6b/no_weather",
+    "paired_joint_success": {
+      "difference": -0.041666666666666664,
+      "ci95": [
+        -0.08936170212765958,
+        0.027586206896551724
+      ],
+      "month_blocks": 11,
+      "note": "Descriptive month-block bootstrap; dependence across months can remain."
+    }
+  },
+  {
+    "model": "qwen3:0.6b",
+    "baseline": "qwen3:0.6b/no_verify",
+    "paired_joint_success": {
+      "difference": -0.0125,
+      "ci95": [
+        -0.030100334448160536,
+        0.012145748987854251
+      ],
+      "month_blocks": 11,
+      "note": "Descriptive month-block bootstrap; dependence across months can remain."
+    }
+  },
+  {
+    "model": "qwen3:1.7b",
+    "baseline": "deterministic/persistence",
+    "paired_joint_success": {
+      "difference": 0.07083333333333333,
+      "ci95": [
+        -0.03208556149732621,
+        0.13523131672597866
+      ],
+      "month_blocks": 11,
+      "note": "Descriptive month-block bootstrap; dependence across months can remain."
+    }
+  },
+  {
+    "model": "qwen3:1.7b",
+    "baseline": "deterministic/analog_numeric",
+    "paired_joint_success": {
+      "difference": 0.008333333333333333,
+      "ci95": [
+        -0.04700854700854701,
+        0.05909090909090909
+      ],
+      "month_blocks": 11,
+      "note": "Descriptive month-block bootstrap; dependence across months can remain."
+    }
+  },
+  {
+    "model": "qwen3:1.7b",
+    "baseline": "qwen3:1.7b/direct",
+    "paired_joint_success": {
+      "difference": 0.008333333333333333,
+      "ci95": [
+        -0.03587443946188341,
+        0.06635071090047394
+      ],
+      "month_blocks": 11,
+      "note": "Descriptive month-block bootstrap; dependence across months can remain."
+    }
+  },
+  {
+    "model": "qwen3:1.7b",
+    "baseline": "qwen3:1.7b/static_rag",
+    "paired_joint_success": {
+      "difference": 0.029166666666666667,
+      "ci95": [
+        -0.006172839506172839,
+        0.06713780918727916
+      ],
+      "month_blocks": 11,
+      "note": "Descriptive month-block bootstrap; dependence across months can remain."
+    }
+  },
+  {
+    "model": "qwen3:1.7b",
+    "baseline": "qwen3:1.7b/react",
+    "paired_joint_success": {
+      "difference": 0.016666666666666666,
+      "ci95": [
+        -0.00881057268722467,
+        0.03535353535353535
+      ],
+      "month_blocks": 11,
+      "note": "Descriptive month-block bootstrap; dependence across months can remain."
+    }
+  },
+  {
+    "model": "qwen3:1.7b",
+    "baseline": "qwen3:1.7b/fixed_verify",
+    "paired_joint_success": {
+      "difference": -0.025,
+      "ci95": [
+        -0.05172413793103448,
+        0.012121212121212121
+      ],
+      "month_blocks": 11,
+      "note": "Descriptive month-block bootstrap; dependence across months can remain."
+    }
+  },
+  {
+    "model": "qwen3:1.7b",
+    "baseline": "qwen3:1.7b/no_weather",
+    "paired_joint_success": {
+      "difference": 0.004166666666666667,
+      "ci95": [
+        -0.034482758620689655,
+        0.03870967741935484
+      ],
+      "month_blocks": 11,
+      "note": "Descriptive month-block bootstrap; dependence across months can remain."
+    }
+  },
+  {
+    "model": "qwen3:1.7b",
+    "baseline": "qwen3:1.7b/no_verify",
+    "paired_joint_success": {
+      "difference": 0,
+      "ci95": [
+        -0.017167381974248927,
+        0.016835016835016835
+      ],
+      "month_blocks": 11,
+      "note": "Descriptive month-block bootstrap; dependence across months can remain."
+    }
+  }
+]
