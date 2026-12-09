@@ -1,0 +1,105 @@
+{
+  "protocol": "2025 primary; 2024 residual secondary; pre-inference amendment",
+  "excluded_previously_evaluated_dates": 50,
+  "2024": {
+    "raw_workbook_rows": 622,
+    "ambiguous_or_unmapped_category": 115,
+    "unmapped_geography": 111,
+    "prior_date_excluded": 48,
+    "before_overlap_exclusion": 348,
+    "after_overlap_exclusion": 270,
+    "reporting_month_counts": {
+      "2024-01": 74,
+      "2024-02": 83,
+      "2024-03": 51,
+      "2024-04": 81,
+      "2024-05": 71,
+      "2024-06": 53,
+      "2024-07": 37,
+      "2024-08": 50,
+      "2024-09": 43,
+      "2024-10": 30,
+      "2024-11": 26,
+      "2024-12": 23
+    },
+    "annual_reporting_months_complete": true,
+    "eligible": {
+      "n": 270,
+      "by_class": {
+        "weather": 72,
+        "non_weather": 198
+      },
+      "months": 12
+    },
+    "xlsx_sha256": "adf4d94201ad9086943412c4d636d462fa9761650c425dc48725a6537552dda3",
+    "pdf_sha256": "cd839a725efe13e7ff8cd998fa5e6e032b3607e5f832148656f69db27b058bbf",
+    "origin": "User-supplied DOE-417 annual summary export, generated 2026-10-07; origin not independently authenticated"
+  },
+  "2025": {
+    "raw_workbook_rows": 426,
+    "unmapped_geography": 92,
+    "ambiguous_or_unmapped_category": 80,
+    "before_overlap_exclusion": 254,
+    "after_overlap_exclusion": 211,
+    "reporting_month_counts": {
+      "2025-01": 30,
+      "2025-02": 20,
+      "2025-03": 35,
+      "2025-04": 25,
+      "2025-05": 20,
+      "2025-06": 28,
+      "2025-07": 66,
+      "2025-08": 22,
+      "2025-09": 59,
+      "2025-10": 42,
+      "2025-11": 57,
+      "2025-12": 22
+    },
+    "annual_reporting_months_complete": true,
+    "eligible": {
+      "n": 211,
+      "by_class": {
+        "weather": 59,
+        "non_weather": 152
+      },
+      "months": 12
+    },
+    "xlsx_sha256": "b574f2262f00c9cb8b8b7cded646b9029cc93686228a6b4f5065a0e5b4ca6c85",
+    "pdf_sha256": "6d05edb08849d79306410fa83f568870cfb3318b9ee4612c956f2f400a94a577",
+    "origin": "User-supplied DOE-417 annual summary export, generated 2026-10-07; origin not independently authenticated"
+  },
+  "splits": {
+    "development": {
+      "n": 155,
+      "by_class": {
+        "weather": 71,
+        "non_weather": 84
+      },
+      "months": 36
+    },
+    "calibration": {
+      "n": 53,
+      "by_class": {
+        "weather": 33,
+        "non_weather": 20
+      },
+      "months": 12
+    },
+    "test_2024": {
+      "n": 270,
+      "by_class": {
+        "weather": 72,
+        "non_weather": 198
+      },
+      "months": 12
+    },
+    "test_2025": {
+      "n": 211,
+      "by_class": {
+        "weather": 59,
+        "non_weather": 152
+      },
+      "months": 12
+    }
+  }
+}

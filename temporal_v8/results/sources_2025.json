@@ -1,0 +1,44 @@
+{
+  "manifest": [
+    {
+      "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz",
+      "path": "StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz",
+      "sha256": "dfa4627401446932774886035c4921f339ca74fe69d505bed319751553d739b9",
+      "bytes": 15571365,
+      "origin": "official NOAA directory snapshot selected by filename revision",
+      "publisher_md5": null
+    },
+    {
+      "url": "https://api.figshare.com/v2/articles/24237376/versions/4",
+      "path": "figshare_24237376_v4.json",
+      "sha256": "4a6398bae8da53a7c31f3b49f49030d7c7b4fe2ea3f82107e1004156aebb946d",
+      "bytes": 11382,
+      "publisher_md5": null
+    },
+    {
+      "url": "https://ndownloader.figshare.com/files/62164877",
+      "path": "eaglei_outages_2025.csv",
+      "sha256": "4148a4a3b26e58024403cef98ccb324d1656f476613d6afff4451e33faf468c9",
+      "bytes": 1402347695,
+      "publisher_md5": "cd2feb1282a42fb048cb6885398bc1cc",
+      "origin": "new download"
+    },
+    {
+      "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2025_Jan_Jun.csv",
+      "path": "EIA930_BALANCE_2025_Jan_Jun.csv",
+      "sha256": "fac4bb991dfa1dab3b4b35300ccab54ac99be13a40ce91954db8ddafb2816242",
+      "bytes": 47565054,
+      "publisher_md5": null,
+      "origin": "new download"
+    },
+    {
+      "url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2025_Jul_Dec.csv",
+      "path": "EIA930_BALANCE_2025_Jul_Dec.csv",
+      "sha256": "1146158b972439db7c7f4cc7d0491e07644ddbf244d03b8ecb44cb2c833d10f1",
+      "bytes": 48256021,
+      "publisher_md5": null,
+      "origin": "new download"
+    }
+  ],
+  "cohort_sha256": "966817adce30fc5ff544a3b19db21e423afec9cedd6f47b54ccef3b04b50b44f"
+}

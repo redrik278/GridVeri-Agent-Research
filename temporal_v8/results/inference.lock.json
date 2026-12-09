@@ -1,0 +1,35 @@
+{
+  "code_manifest": "717461c1103dbfe0c0e330172c63b4cdd774e41ddb3bedf5a8a9c677eea20769",
+  "prepared": "92f146edb486766d51d03a6d51922cdc245f8fd3fd8c1e3c26f9786c63d739cd",
+  "model": {
+    "model": "qwen3:4b",
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "ollama": {
+      "version": "0.40.19"
+    },
+    "python": "3.11.9",
+    "libraries": {
+      "sklearn": "1.5.2",
+      "pandas": "2.2.3",
+      "scipy": "1.13.1",
+      "numpy": "1.26.4",
+      "lxml": "5.3.2"
+    }
+  },
+  "methods": [
+    "majority",
+    "keyword",
+    "numeric_logistic",
+    "text_numeric_logistic",
+    "numeric_random_forest",
+    "direct",
+    "static_rag",
+    "adaptive_rag",
+    "critic_raw",
+    "verified_agent",
+    "fixed_hybrid",
+    "calibrated_hybrid",
+    "selective_hybrid"
+  ],
+  "seed": 20261208
+}

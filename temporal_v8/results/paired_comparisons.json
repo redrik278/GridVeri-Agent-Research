@@ -1,0 +1,158 @@
+[
+  {
+    "split": "test_2025",
+    "method": "calibrated_hybrid",
+    "comparator": "numeric_logistic",
+    "delta": 0.00708073148974131,
+    "month_blocks": 12,
+    "valid_bootstraps": 2000,
+    "95pct_month_block_interval": [
+      -0.018617021276595702,
+      0.03315946348733223
+    ],
+    "note": "Descriptive paired percentile bootstrap; few months limit precision. Not population equivalence."
+  },
+  {
+    "split": "test_2025",
+    "method": "critic_raw",
+    "comparator": "static_rag",
+    "delta": -0.07376226583407675,
+    "month_blocks": 12,
+    "valid_bootstraps": 2000,
+    "95pct_month_block_interval": [
+      -0.10612535612535623,
+      -0.026315789473684292
+    ],
+    "note": "Descriptive paired percentile bootstrap; few months limit precision. Not population equivalence."
+  },
+  {
+    "split": "test_2025",
+    "method": "critic_raw",
+    "comparator": "adaptive_rag",
+    "delta": 0.016447368421052655,
+    "month_blocks": 12,
+    "valid_bootstraps": 2000,
+    "95pct_month_block_interval": [
+      0.0050000000000000044,
+      0.030701754385964897
+    ],
+    "note": "Descriptive paired percentile bootstrap; few months limit precision. Not population equivalence."
+  },
+  {
+    "split": "test_2025",
+    "method": "adaptive_rag",
+    "comparator": "static_rag",
+    "delta": -0.0902096342551294,
+    "month_blocks": 12,
+    "valid_bootstraps": 2000,
+    "95pct_month_block_interval": [
+      -0.12264150943396224,
+      -0.03933819275714456
+    ],
+    "note": "Descriptive paired percentile bootstrap; few months limit precision. Not population equivalence."
+  },
+  {
+    "split": "test_2025",
+    "method": "fixed_hybrid",
+    "comparator": "numeric_logistic",
+    "delta": -0.009366636931311345,
+    "month_blocks": 12,
+    "valid_bootstraps": 2000,
+    "95pct_month_block_interval": [
+      -0.03955182072829133,
+      0.020944741532976874
+    ],
+    "note": "Descriptive paired percentile bootstrap; few months limit precision. Not population equivalence."
+  },
+  {
+    "split": "test_2025",
+    "method": "verified_agent",
+    "comparator": "critic_raw",
+    "delta": -0.25780553077609275,
+    "month_blocks": 12,
+    "valid_bootstraps": 2000,
+    "95pct_month_block_interval": [
+      -0.3172016959418534,
+      -0.20322580645161292
+    ],
+    "note": "Descriptive paired percentile bootstrap; few months limit precision. Not population equivalence."
+  },
+  {
+    "split": "test_2024",
+    "method": "calibrated_hybrid",
+    "comparator": "numeric_logistic",
+    "delta": -0.008838383838383757,
+    "month_blocks": 12,
+    "valid_bootstraps": 2000,
+    "95pct_month_block_interval": [
+      -0.025139664804469275,
+      0.007251216486976464
+    ],
+    "note": "Descriptive paired percentile bootstrap; few months limit precision. Not population equivalence."
+  },
+  {
+    "split": "test_2024",
+    "method": "critic_raw",
+    "comparator": "static_rag",
+    "delta": -0.03535353535353536,
+    "month_blocks": 12,
+    "valid_bootstraps": 2000,
+    "95pct_month_block_interval": [
+      -0.0705339485827291,
+      -0.003343465045592686
+    ],
+    "note": "Descriptive paired percentile bootstrap; few months limit precision. Not population equivalence."
+  },
+  {
+    "split": "test_2024",
+    "method": "critic_raw",
+    "comparator": "adaptive_rag",
+    "delta": 0.01388888888888884,
+    "month_blocks": 12,
+    "valid_bootstraps": 2000,
+    "95pct_month_block_interval": [
+      0.0,
+      0.03076923076923077
+    ],
+    "note": "Descriptive paired percentile bootstrap; few months limit precision. Not population equivalence."
+  },
+  {
+    "split": "test_2024",
+    "method": "adaptive_rag",
+    "comparator": "static_rag",
+    "delta": -0.0492424242424242,
+    "month_blocks": 12,
+    "valid_bootstraps": 2000,
+    "95pct_month_block_interval": [
+      -0.09692513368983957,
+      -0.0085045793889017
+    ],
+    "note": "Descriptive paired percentile bootstrap; few months limit precision. Not population equivalence."
+  },
+  {
+    "split": "test_2024",
+    "method": "fixed_hybrid",
+    "comparator": "numeric_logistic",
+    "delta": -0.011363636363636243,
+    "month_blocks": 12,
+    "valid_bootstraps": 2000,
+    "95pct_month_block_interval": [
+      -0.029814271749755594,
+      0.005364677516576322
+    ],
+    "note": "Descriptive paired percentile bootstrap; few months limit precision. Not population equivalence."
+  },
+  {
+    "split": "test_2024",
+    "method": "verified_agent",
+    "comparator": "critic_raw",
+    "delta": -0.23232323232323232,
+    "month_blocks": 12,
+    "valid_bootstraps": 2000,
+    "95pct_month_block_interval": [
+      -0.31728603603603606,
+      -0.17487922705314007
+    ],
+    "note": "Descriptive paired percentile bootstrap; few months limit precision. Not population equivalence."
+  }
+]

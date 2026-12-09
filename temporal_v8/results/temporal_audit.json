@@ -1,0 +1,78 @@
+{
+  "archive_sha256": "828454160b929655039375ed24fccfc30b468a6e17cf5ca9b301e5acebd7cb85",
+  "review_sha256": "dfe30b150ec08cd7f12270724b54d33d27866c5e033ac58c59930084e99e652d",
+  "archive_integrity": "passed",
+  "verified_input_manifest": true,
+  "verified_checkpoint_fingerprints": 534,
+  "verified_metric_groups": 39,
+  "verified_paired_intervals": 12,
+  "case_counts": {
+    "development": 155,
+    "calibration": 53,
+    "test_2024": 270,
+    "test_2025": 211
+  },
+  "evaluation_rows": 6942,
+  "review_all": {
+    "Confirm": 52,
+    "Uncertain": 15,
+    "Partly supported": 9,
+    "Reject": 14
+  },
+  "review_original_methods": {
+    "static_rag": {
+      "Confirm": 27,
+      "Reject": 4,
+      "Partly supported": 4,
+      "Uncertain": 5
+    },
+    "critic_raw": {
+      "Partly supported": 5,
+      "Reject": 9,
+      "Confirm": 19,
+      "Uncertain": 7
+    }
+  },
+  "repeat_matches": 7,
+  "repeat_n": 10,
+  "confirmed_definite_without_citations": 1,
+  "failed_stages": {
+    "first": 104,
+    "adaptive": 17,
+    "critic": 3,
+    "static": 6
+  },
+  "failed_stage_attempts": 260,
+  "failed_stage_attempts_with_out_of_pool_ids": 260,
+  "affected_contexts": 122,
+  "method_cost": {
+    "direct": {
+      "invalid_paths": 0,
+      "all_paths": 534,
+      "test_invalid_paths": 0,
+      "test_median_seconds": 5.296657897000841,
+      "test_mean_tokens": 166.45945945945945
+    },
+    "static_rag": {
+      "invalid_paths": 6,
+      "all_paths": 534,
+      "test_invalid_paths": 6,
+      "test_median_seconds": 39.48301048400026,
+      "test_mean_tokens": 883.9625779625779
+    },
+    "adaptive_rag": {
+      "invalid_paths": 121,
+      "all_paths": 534,
+      "test_invalid_paths": 112,
+      "test_median_seconds": 30.33003784200082,
+      "test_mean_tokens": 1245.3139293139293
+    },
+    "critic_raw": {
+      "invalid_paths": 122,
+      "all_paths": 534,
+      "test_invalid_paths": 113,
+      "test_median_seconds": 43.589265071994305,
+      "test_mean_tokens": 2171.5051975051974
+    }
+  }
+}

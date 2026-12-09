@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "n_development": 155,
+  "n_calibration": 53,
+  "n_test": 481,
+  "test_2025": 211,
+  "test_2024": 270,
+  "evaluation_rows": 6942,
+  "invalid_model_responses": 249,
+  "human_review": "pending actual author assessment"
+}

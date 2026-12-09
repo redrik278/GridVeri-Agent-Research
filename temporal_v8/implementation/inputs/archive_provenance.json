@@ -1,0 +1,23 @@
+{
+  "v4": {
+    "archive": "UPLOAD_THIS_GRIDVERI_V4_RESULTS.zip",
+    "archive_sha256": "ed479fa0fec41e0e0dbf1aea7383fcac23febaee9c6c012590505c1c2dc91c8a",
+    "cohort_sha256": "7e9d3b7e07b9f9925ec68f1c2f0617c7cba9bda6f41fa8e0a28542a0b286258e",
+    "rows": 75,
+    "purpose": "excluded prior dates only"
+  },
+  "v6": {
+    "archive": "UPLOAD_THIS_GRIDVERI_V6_RESULTS.zip",
+    "archive_sha256": "b45655771d0b0f7112beba44c2fb2c8fcba30ee46d124f63eb796f340bb60f6f",
+    "cohort_sha256": "a472333304839480bbd40e8f170428a7a22b1f6618bdd537eecb6c8e71c7124b",
+    "rows": 176,
+    "purpose": "development/calibration context and original numeric aggregates"
+  },
+  "v7": {
+    "archive": "UPLOAD_THIS_GRIDVERI_V7_RESULTS(1).zip",
+    "archive_sha256": "eef62f69cb7d426220a19de1242c08c59dd88a9d37daea4ca71e8db9956c7c59",
+    "cohort_sha256": "4f3bf5fac3d3d340717f8133666ca911fa8cf1844cd92fb3fa33bb004e531c28",
+    "rows": 128,
+    "purpose": "development/calibration context and original numeric aggregates"
+  }
+}

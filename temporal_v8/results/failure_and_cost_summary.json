@@ -1,0 +1,41 @@
+{
+  "failed_stages": {
+    "first": 104,
+    "adaptive": 17,
+    "critic": 3,
+    "static": 6
+  },
+  "failed_stage_attempts": 260,
+  "failed_stage_attempts_with_out_of_pool_ids": 260,
+  "affected_contexts": 122,
+  "method_cost": {
+    "direct": {
+      "invalid_paths": 0,
+      "all_paths": 534,
+      "test_invalid_paths": 0,
+      "test_median_seconds": 5.296657897000841,
+      "test_mean_tokens": 166.45945945945945
+    },
+    "static_rag": {
+      "invalid_paths": 6,
+      "all_paths": 534,
+      "test_invalid_paths": 6,
+      "test_median_seconds": 39.48301048400026,
+      "test_mean_tokens": 883.9625779625779
+    },
+    "adaptive_rag": {
+      "invalid_paths": 121,
+      "all_paths": 534,
+      "test_invalid_paths": 112,
+      "test_median_seconds": 30.33003784200082,
+      "test_mean_tokens": 1245.3139293139293
+    },
+    "critic_raw": {
+      "invalid_paths": 122,
+      "all_paths": 534,
+      "test_invalid_paths": 113,
+      "test_median_seconds": 43.589265071994305,
+      "test_mean_tokens": 2171.5051975051974
+    }
+  }
+}

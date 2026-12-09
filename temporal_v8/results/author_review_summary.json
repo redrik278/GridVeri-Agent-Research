@@ -1,0 +1,25 @@
+{
+  "review_all": {
+    "Confirm": 52,
+    "Uncertain": 15,
+    "Partly supported": 9,
+    "Reject": 14
+  },
+  "review_original_methods": {
+    "static_rag": {
+      "Confirm": 27,
+      "Reject": 4,
+      "Partly supported": 4,
+      "Uncertain": 5
+    },
+    "critic_raw": {
+      "Partly supported": 5,
+      "Reject": 9,
+      "Confirm": 19,
+      "Uncertain": 7
+    }
+  },
+  "repeat_matches": 7,
+  "repeat_n": 10,
+  "confirmed_definite_without_citations": 1
+}

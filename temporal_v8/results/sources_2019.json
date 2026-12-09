@@ -1,0 +1,13 @@
+{
+  "manifest": [
+    {
+      "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2019_c20261119.csv.gz",
+      "path": "StormEvents_details-ftp_v1.0_d2019_c20261119.csv.gz",
+      "sha256": "35ae6ee519ff19e057ada1f55e42e3e86a7faaeebee3e48390c82a36f639f939",
+      "bytes": 14633413,
+      "origin": "verified existing cache",
+      "publisher_md5": null
+    }
+  ],
+  "cohort_sha256": "3368d0d68edc9f47bc99f8d1c5c182419618f4c33d6841ebfe46dd1794cf6e2d"
+}

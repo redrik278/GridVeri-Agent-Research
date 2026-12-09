@@ -1,0 +1,12 @@
+{
+  "base": "numeric",
+  "weight": 0.15,
+  "threshold": 0.8,
+  "calibration_balanced_accuracy": {
+    "numeric": 0.8295454545454546,
+    "text": 0.7992424242424243,
+    "forest": 0.7295454545454545
+  },
+  "calibration_n": 53,
+  "note": "Forced prediction and verification are distinct; fusion uses valid probabilities, not causal support. Zero weight allowed."
+}
